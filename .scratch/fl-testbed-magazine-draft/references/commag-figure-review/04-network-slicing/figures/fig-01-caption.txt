@@ -1,0 +1,6 @@
+Fig. 1. Key 5G use cases and their requirements. In this illustration, further
+the distance of a requirement from the center, more important it is to the
+corresponding use case. It is inspired by a similar illustration from ITU [2].
+Diverse use cases need to be mapped to suitably tailored network structures.
+It is therefore vital for a 5G architecture to be ﬂexible to realize different
+structures as needed.

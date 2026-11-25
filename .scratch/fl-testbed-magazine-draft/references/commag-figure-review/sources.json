@@ -1,0 +1,57 @@
+[
+  {
+    "slug": "01-wireless-fl",
+    "doi": "10.1109/MCOM.001.1900461",
+    "pdf_url": "https://arxiv.org/pdf/1908.06847",
+    "crossref_title": [
+      "Federated Learning for Wireless Communications: Motivation, Opportunities, and Challenges"
+    ],
+    "journal": [
+      "IEEE Communications Magazine"
+    ],
+    "title": "Federated Learning for Wireless Communications: Motivation, Opportunities, and Challenges",
+    "cited_by_count": 989,
+    "source": "IEEE Communications Magazine",
+    "pdf_bytes": 637249
+  },
+  {
+    "slug": "02-intelligent-edge",
+    "doi": "10.1109/MCOM.001.1900103",
+    "pdf_url": "https://arxiv.org/pdf/1809.00343",
+    "crossref_title": [
+      "Toward an Intelligent Edge: Wireless Communication Meets Machine Learning"
+    ],
+    "journal": [
+      "IEEE Communications Magazine"
+    ],
+    "title": "Toward an Intelligent Edge: Wireless Communication Meets Machine Learning",
+    "cited_by_count": 713,
+    "source": "IEEE Communications Magazine",
+    "pdf_bytes": 5959987
+  },
+  {
+    "slug": "03-collaborative-mec",
+    "doi": "10.1109/MCOM.2017.1600863",
+    "pdf_url": "https://arxiv.org/pdf/1612.03184",
+    "crossref_title": [
+      "Collaborative Mobile Edge Computing in 5G Networks: New Paradigms, Scenarios, and Challenges"
+    ],
+    "journal": [
+      "IEEE Communications Magazine"
+    ],
+    "title": "Collaborative Mobile Edge Computing in 5G Networks: New Paradigms, Scenarios, and Challenges",
+    "cited_by_count": 945,
+    "source": "IEEE Communications Magazine",
+    "pdf_bytes": 1053366
+  },
+  {
+    "slug": "04-network-slicing",
+    "doi": "10.1109/MCOM.2017.1600951",
+    "pdf_url": "https://www.pure.ed.ac.uk/ws/files/32883461/network_slicing_5g_final_version_1.pdf",
+    "crossref_error": "429 Client Error: Too Many Requests for url: https://api.crossref.org/works/10.1109/MCOM.2017.1600951",
+    "title": "Network Slicing in 5G: Survey and Challenges",
+    "cited_by_count": 1431,
+    "source": "IEEE Communications Magazine",
+    "pdf_bytes": 341999
+  }
+]

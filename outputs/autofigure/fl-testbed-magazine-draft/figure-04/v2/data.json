@@ -1,0 +1,34 @@
+{
+  "figure": "Figure 4 v2",
+  "status": "Illustrative, not measured; not evidence for a difference between A and B.",
+  "source": {
+    "path": ".scratch/fl-testbed-magazine-draft/prototypes/figure_ab_example.py",
+    "pair": 1,
+    "round_number": 1,
+    "status": "Original synthetic layout example, not measured",
+    "update_acceptance_definition": "Server accepts a valid client update.",
+    "all_ten_rule": "Maximum acceptance time across all ten valid updates for each arm in this round.",
+    "evaluation_seconds_used": false,
+    "client_order": ["C01", "C02", "C03", "C04", "C05", "C06", "C07", "C08", "C09", "C10"],
+    "original_update_acceptance_seconds": {
+      "A": [105, 90, 133, 107, 121, 111, 98, 122, 117, 125],
+      "B": [84, 88, 126, 90, 97, 122, 100, 115, 102, 117]
+    },
+    "last_accepted_client": {"A": "C03", "B": "C03"}
+  },
+  "axis": {"unit": "seconds", "zero": "Each arm's own round model release", "limits": [0, 150], "ticks": [0, 30, 60, 90, 120, 150]},
+  "lanes": [
+    {"participant": "C03", "arm": "A", "model_release_s": 0, "model_verified_placeholder_s": 18, "training_end_placeholder_s": 70, "upload_start_placeholder_s": 80, "server_update_acceptance_original_illustrative_s": 133},
+    {"participant": "C03", "arm": "B", "model_release_s": 0, "model_verified_placeholder_s": 18, "training_end_placeholder_s": 70, "upload_start_placeholder_s": 80, "server_update_acceptance_original_illustrative_s": 126},
+    {"participant": "C08", "arm": "A", "model_release_s": 0, "model_verified_placeholder_s": 19, "training_end_placeholder_s": 74, "upload_start_placeholder_s": 82, "server_update_acceptance_original_illustrative_s": 122},
+    {"participant": "C08", "arm": "B", "model_release_s": 0, "model_verified_placeholder_s": 19, "training_end_placeholder_s": 74, "upload_start_placeholder_s": 82, "server_update_acceptance_original_illustrative_s": 115},
+    {"participant": "Server", "arm": "A", "model_release_s": 0, "all_clients_model_received_confirmed_placeholder_s": 22, "all_ten_updates_accepted_original_illustrative_s": 133, "aggregation_done_placeholder_s": 143},
+    {"participant": "Server", "arm": "B", "model_release_s": 0, "all_clients_model_received_confirmed_placeholder_s": 22, "all_ten_updates_accepted_original_illustrative_s": 126, "aggregation_done_placeholder_s": 136}
+  ],
+  "placeholder_policy": {
+    "status": "Layout placeholders only; none of these milestones has a measured timestamp.",
+    "client_milestones": "Each shown client's model verification, training end and upload start are fixed across A/B for the illustration.",
+    "server_confirmation": "Common 22 s placeholder after the displayed clients' verification points.",
+    "server_aggregation": "Ends at the original illustrative all-ten acceptance time plus an arbitrary 10 s layout interval in both arms; not sourced from evaluation_seconds."
+  }
+}

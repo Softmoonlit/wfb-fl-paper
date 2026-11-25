@@ -1,0 +1,5 @@
+Fig. 5. Mobile Station (MS) #1 and #2 are located at cell-center and cell-edge
+regions, respectively. Since the MS #1 is far from the neighbouring BSs, the
+signal demodulation can be performed at the edge (layer 1). However, MS #2
+is located at the cell-edge region and its interference to the neighbouring BSs
+should be canceled at upper layer (layer 2).

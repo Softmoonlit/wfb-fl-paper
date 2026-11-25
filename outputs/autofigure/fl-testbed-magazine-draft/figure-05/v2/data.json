@@ -1,0 +1,144 @@
+{
+  "disclosure": "示意数据，非实测",
+  "source": "../v1/data.json",
+  "aggregation": "For each configuration and round, separately average cumulative evaluation time and test accuracy across three illustrative jobs. Convert mean seconds to minutes by dividing by 60.",
+  "shared_start": {
+    "round": 0,
+    "mean_evaluation_min": 0,
+    "mean_accuracy_pct": 10
+  },
+  "configurations": {
+    "A": [
+      {
+        "round": 1,
+        "sum_evaluation_seconds": 508,
+        "sum_accuracy_pct": 62,
+        "n_jobs": 3,
+        "mean_evaluation_min": 2.8222222222222224,
+        "mean_accuracy_pct": 20.666666666666668
+      },
+      {
+        "round": 2,
+        "sum_evaluation_seconds": 1015,
+        "sum_accuracy_pct": 94,
+        "n_jobs": 3,
+        "mean_evaluation_min": 5.638888888888889,
+        "mean_accuracy_pct": 31.333333333333332
+      },
+      {
+        "round": 3,
+        "sum_evaluation_seconds": 1494,
+        "sum_accuracy_pct": 120,
+        "n_jobs": 3,
+        "mean_evaluation_min": 8.3,
+        "mean_accuracy_pct": 40.0
+      },
+      {
+        "round": 4,
+        "sum_evaluation_seconds": 1973,
+        "sum_accuracy_pct": 144,
+        "n_jobs": 3,
+        "mean_evaluation_min": 10.96111111111111,
+        "mean_accuracy_pct": 48.0
+      },
+      {
+        "round": 5,
+        "sum_evaluation_seconds": 2457,
+        "sum_accuracy_pct": 156,
+        "n_jobs": 3,
+        "mean_evaluation_min": 13.65,
+        "mean_accuracy_pct": 52.0
+      },
+      {
+        "round": 6,
+        "sum_evaluation_seconds": 2964,
+        "sum_accuracy_pct": 176,
+        "n_jobs": 3,
+        "mean_evaluation_min": 16.466666666666665,
+        "mean_accuracy_pct": 58.666666666666664
+      },
+      {
+        "round": 7,
+        "sum_evaluation_seconds": 3449,
+        "sum_accuracy_pct": 186,
+        "n_jobs": 3,
+        "mean_evaluation_min": 19.16111111111111,
+        "mean_accuracy_pct": 62.0
+      },
+      {
+        "round": 8,
+        "sum_evaluation_seconds": 3917,
+        "sum_accuracy_pct": 194,
+        "n_jobs": 3,
+        "mean_evaluation_min": 21.761111111111113,
+        "mean_accuracy_pct": 64.66666666666667
+      }
+    ],
+    "B": [
+      {
+        "round": 1,
+        "sum_evaluation_seconds": 469,
+        "sum_accuracy_pct": 67,
+        "n_jobs": 3,
+        "mean_evaluation_min": 2.6055555555555556,
+        "mean_accuracy_pct": 22.333333333333332
+      },
+      {
+        "round": 2,
+        "sum_evaluation_seconds": 933,
+        "sum_accuracy_pct": 102,
+        "n_jobs": 3,
+        "mean_evaluation_min": 5.183333333333334,
+        "mean_accuracy_pct": 34.0
+      },
+      {
+        "round": 3,
+        "sum_evaluation_seconds": 1422,
+        "sum_accuracy_pct": 128,
+        "n_jobs": 3,
+        "mean_evaluation_min": 7.9,
+        "mean_accuracy_pct": 42.666666666666664
+      },
+      {
+        "round": 4,
+        "sum_evaluation_seconds": 1908,
+        "sum_accuracy_pct": 148,
+        "n_jobs": 3,
+        "mean_evaluation_min": 10.6,
+        "mean_accuracy_pct": 49.333333333333336
+      },
+      {
+        "round": 5,
+        "sum_evaluation_seconds": 2362,
+        "sum_accuracy_pct": 166,
+        "n_jobs": 3,
+        "mean_evaluation_min": 13.122222222222222,
+        "mean_accuracy_pct": 55.333333333333336
+      },
+      {
+        "round": 6,
+        "sum_evaluation_seconds": 2841,
+        "sum_accuracy_pct": 175,
+        "n_jobs": 3,
+        "mean_evaluation_min": 15.783333333333333,
+        "mean_accuracy_pct": 58.333333333333336
+      },
+      {
+        "round": 7,
+        "sum_evaluation_seconds": 3316,
+        "sum_accuracy_pct": 188,
+        "n_jobs": 3,
+        "mean_evaluation_min": 18.42222222222222,
+        "mean_accuracy_pct": 62.666666666666664
+      },
+      {
+        "round": 8,
+        "sum_evaluation_seconds": 3792,
+        "sum_accuracy_pct": 197,
+        "n_jobs": 3,
+        "mean_evaluation_min": 21.066666666666666,
+        "mean_accuracy_pct": 65.66666666666667
+      }
+    ]
+  }
+}

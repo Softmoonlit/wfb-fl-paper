@@ -1,0 +1,206 @@
+[
+  {
+    "paper": "01-wireless-fl",
+    "figure": 1,
+    "pdf_page": 2,
+    "clip_pt": [
+      43,
+      49,
+      301,
+      229
+    ],
+    "caption": "Fig. 1: An illustration of the concept of federated learning. While\nindividually training of each local learner over its limited dataset\nleads to partial models, by collaborative training, a comprehensive\nmodel can be achieved."
+  },
+  {
+    "paper": "01-wireless-fl",
+    "figure": 2,
+    "pdf_page": 3,
+    "clip_pt": [
+      311,
+      51,
+      564,
+      220
+    ],
+    "caption": "Fig. 2:\nIllustration of the application of federated learning for\nedge computing and caching. Here, the local learners can be edge\nusers (self-driving cars in an autonomous vehicle network or users'\naugmented/virtual reality headsets) and the aggregator can be an edge\ncomputing platform (such as radio base stations or unmanned aerial\nvehicles) in the edge network."
+  },
+  {
+    "paper": "01-wireless-fl",
+    "figure": 3,
+    "pdf_page": 4,
+    "clip_pt": [
+      70,
+      315,
+      283,
+      465
+    ],
+    "caption": "Fig. 3: Comparison of the error performance of the federated learning\nand the baseline centralized schemes."
+  },
+  {
+    "paper": "01-wireless-fl",
+    "figure": 4,
+    "pdf_page": 5,
+    "clip_pt": [
+      48,
+      54,
+      301,
+      184
+    ],
+    "caption": "Fig. 4: 3GPP 5G system architecture [3]."
+  },
+  {
+    "paper": "02-intelligent-edge",
+    "figure": 1,
+    "pdf_page": 2,
+    "clip_pt": [
+      53,
+      255,
+      542,
+      433
+    ],
+    "caption": "Fig. 1. Layered in-network machine learning architecture."
+  },
+  {
+    "paper": "02-intelligent-edge",
+    "figure": 2,
+    "pdf_page": 4,
+    "clip_pt": [
+      55,
+      280,
+      545,
+      701
+    ],
+    "caption": "Fig. 2. (a) Federated learning using wirelessly distributed data. (b) Performance comparison between AirComp and \nOFDMA in test accuracy (left) and communication latency (right). The implementation details are specified as follows. \nFor AirComp, model parameters are analog-modulated and each sub-band is dedicated for single-parameter transmis-\nsion; truncated-channel inversion (power control) under the transmit-power constraint is used to tackle the channel fad-\ning. For OFDMA, model parameters are first quantized into a bit sequence (16-bit per parameter). Then adaptive \nMQAM modulation is adopted to adapt the data rate to the channel condition such that the spectrum efficiency is max-\nimized while the target bit-error-rate of 10-3 is maintained."
+  },
+  {
+    "paper": "02-intelligent-edge",
+    "figure": 3,
+    "pdf_page": 7,
+    "clip_pt": [
+      55,
+      173,
+      545,
+      579
+    ],
+    "caption": "Fig. 3 (a) A communication system with learning-driven RRM. (b) Illustration of the issue of data-label mismatch \nwhich is equivalent to that transmitted and received samples lie at different sides of the decision boundary \n(misalignment). (c) Classification performance for importance-aware retransmission and two baselines. The MRC \ncombining technique is applied to coherently combine all the retransmission observations for maximizing the receive \nSNR. The retransmission stops when the receive SNR meets a predefined threshold. The average receive SNR is 10 dB."
+  },
+  {
+    "paper": "02-intelligent-edge",
+    "figure": 4,
+    "pdf_page": 10,
+    "clip_pt": [
+      55,
+      134,
+      547,
+      560
+    ],
+    "caption": "Fig. 4 (a) Principle of Grassmann analog encoding. (b) An edge-learning system based on FAT. (c) The channel-training \noverhead versus normalized Doppler shift for the target classification error rate of 10-3. (d)  Effect of Doppler shift. The \nimplementation details are specified as follows. Like FAT, analog MIMO transmits data samples directly by linear-\nanalog modulation but without GAE, thus requiring channel training. On the other hand, digital MIMO quantizes data \nsamples into 8-bit per coefficient and modulates each symbol using QPSK before MIMO transmission. All considered \nschemes have no error control coding."
+  },
+  {
+    "paper": "02-intelligent-edge",
+    "figure": 5,
+    "pdf_page": 12,
+    "clip_pt": [
+      97,
+      206,
+      499,
+      513
+    ],
+    "caption": "Fig. 5. 3GPP network virtualization architecture supporting implementation of edge computing and learning."
+  },
+  {
+    "paper": "03-collaborative-mec",
+    "figure": 1,
+    "pdf_page": 2,
+    "clip_pt": [
+      46,
+      52,
+      565,
+      295
+    ],
+    "caption": "Fig. 1.\nIllustration of Mobile Edge Computing Network."
+  },
+  {
+    "paper": "03-collaborative-mec",
+    "figure": 2,
+    "pdf_page": 4,
+    "clip_pt": [
+      41,
+      53,
+      564,
+      231
+    ],
+    "caption": "Fig. 2.\nBlock diagram showing tasks of different mobile applications in (a) image processing domain (Canny-edge detection); (b) ubiquitous health-care\ndomain (Stress quantiﬁcation). The blue blocks in these applications represent the computationally-intensive tasks of the applications that can be ofﬂoaded to\nthe remote resources (edge and cloud); (c) Comparison of different startegies to execute computationally-intensive mobile applications."
+  },
+  {
+    "paper": "03-collaborative-mec",
+    "figure": 3,
+    "pdf_page": 4,
+    "clip_pt": [
+      310,
+      279,
+      564,
+      460
+    ],
+    "caption": "Fig. 3. Illustration of collaborative video caching and processing framework\ndeployed on MEC network."
+  },
+  {
+    "paper": "03-collaborative-mec",
+    "figure": 4,
+    "pdf_page": 5,
+    "clip_pt": [
+      44,
+      53,
+      565,
+      220
+    ],
+    "caption": "Fig. 4.\nConsidered caching strategies: (i) Pro-Cache—non-collaborative caching with processing, (ii) Co-Cache—collaborative caching without processing,\n(iii) Pro-CoCache—collaborative caching with processing and (iv) CoPro-CoCache—collaborative caching with collaborative processing (proposed); Video\nduration is set to 10 min, and each video has four variants with relative bit rates of 0.82, 0.67, 0.55 and 0.45 of the original video bit rate (2 Mbps);\n(a) Backhaul trafﬁc load versus Processing Capacity (Mbps) with Cache Capacity = 30% library size, (b) Backhaul trafﬁc load versus Cache Capacity, (c)\nProcessing resource utilization versus Arrival Rate (request/BS/min) and Cache Capacity, in (b, c) we set Processing Capacity = 40 Mbps."
+  },
+  {
+    "paper": "03-collaborative-mec",
+    "figure": 5,
+    "pdf_page": 6,
+    "clip_pt": [
+      340,
+      53,
+      532,
+      249
+    ],
+    "caption": "Fig. 5. Mobile Station (MS) #1 and #2 are located at cell-center and cell-edge\nregions, respectively. Since the MS #1 is far from the neighbouring BSs, the\nsignal demodulation can be performed at the edge (layer 1). However, MS #2\nis located at the cell-edge region and its interference to the neighbouring BSs\nshould be canceled at upper layer (layer 2)."
+  },
+  {
+    "paper": "04-network-slicing",
+    "figure": 1,
+    "pdf_page": 3,
+    "clip_pt": [
+      46,
+      50,
+      303,
+      228
+    ],
+    "caption": "Fig. 1. Key 5G use cases and their requirements. In this illustration, further\nthe distance of a requirement from the center, more important it is to the\ncorresponding use case. It is inspired by a similar illustration from ITU [2].\nDiverse use cases need to be mapped to suitably tailored network structures.\nIt is therefore vital for a 5G architecture to be ﬂexible to realize different\nstructures as needed."
+  },
+  {
+    "paper": "04-network-slicing",
+    "figure": 2,
+    "pdf_page": 3,
+    "clip_pt": [
+      309,
+      50,
+      566,
+      196
+    ],
+    "caption": "Fig. 2. Generic framework representing various 5G architectural proposals.\nWe review and appraise the 5G network slicing literature with respect to this\nframework."
+  },
+  {
+    "paper": "04-network-slicing",
+    "figure": 3,
+    "pdf_page": 7,
+    "clip_pt": [
+      45,
+      52,
+      566,
+      432
+    ],
+    "caption": "Fig. 3. Maturity level of various aspects of 5G network slicing research."
+  }
+]

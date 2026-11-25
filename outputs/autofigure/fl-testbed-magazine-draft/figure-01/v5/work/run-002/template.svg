@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1504 704" width="1504" height="704">
+  <defs>
+    <!-- Arrowhead markers -->
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2463EB"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#C85A17"/>
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#777777"/>
+    </marker>
+    <marker id="arrow-dark" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#333333"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1504" height="704" fill="#FFFFFF"/>
+
+  <!-- ==================== TITLES ==================== -->
+  <text x="240" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="25" font-weight="bold" fill="#000000" text-anchor="middle">两端节点的五层逻辑结构</text>
+  <text x="965" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="25" font-weight="bold" fill="#000000" text-anchor="middle">模型交换与训练闭环</text>
+
+  <!-- ==================== LEFT SIDE: 5 LAYERS ==================== -->
+  <!-- Curly Braces and Headers -->
+  <text x="135" y="93" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">服务端</text>
+  <text x="355" y="93" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">客户端</text>
+
+  <!-- Braces above Layer 1 -->
+  <path d="M 25,124 C 25,116 35,116 45,116 L 123,116 C 132,116 135,108 135,108 C 135,108 138,116 147,116 L 225,116 C 235,116 242,116 242,124" fill="none" stroke="#222222" stroke-width="1.8"/>
+  <path d="M 248,124 C 248,116 258,116 268,116 L 343,116 C 352,116 355,108 355,108 C 355,108 358,116 367,116 L 445,116 C 455,116 462,116 462,124" fill="none" stroke="#222222" stroke-width="1.8"/>
+
+  <!-- Layer 1: 联邦学习算法层 -->
+  <rect x="25" y="136" width="437" height="56" rx="8" fill="#ECEEF2" stroke="#111111" stroke-width="2.4"/>
+  <text x="243" y="172" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">联邦学习算法层</text>
+
+  <!-- Layer 2: 联邦学习运行层 -->
+  <rect x="25" y="206" width="437" height="88" rx="8" fill="#ECEEF2" stroke="#111111" stroke-width="2.4"/>
+  <text x="243" y="243" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">联邦学习运行层</text>
+  <text x="243" y="275" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="normal" fill="#000000" text-anchor="middle">发布/等待 · 提交/收齐</text>
+
+  <!-- Layer 3: 传输适配层 -->
+  <rect x="25" y="308" width="437" height="88" rx="8" fill="#ECEEF2" stroke="#111111" stroke-width="2.4"/>
+  <text x="243" y="345" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">传输适配层</text>
+  <text x="243" y="377" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="normal" fill="#000000" text-anchor="middle">UFTP · HTTP PUT/TCP</text>
+
+  <!-- TUN Virtual Network Interface -->
+  <!-- Top notch bars -->
+  <line x1="3" y1="416" x2="105" y2="416" stroke="#111111" stroke-width="3"/>
+  <line x1="382" y1="416" x2="483" y2="416" stroke="#111111" stroke-width="3"/>
+  <text x="243" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">TUN 虚拟网络接口</text>
+  <text x="243" y="450" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#000000" text-anchor="middle">上层 IP 数据边界</text>
+
+  <!-- Lower Container Frame -->
+  <path d="M 105,438 L 3,438 L 3,688 L 483,688 L 483,438 L 382,438" fill="none" stroke="#111111" stroke-width="2.4"/>
+
+  <!-- Layer 4: 链路控制层 -->
+  <rect x="23" y="492" width="441" height="86" rx="8" fill="#ECEEF2" stroke="#111111" stroke-width="2.4"/>
+  <text x="243" y="528" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">链路控制层</text>
+  <text x="243" y="560" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="normal" fill="#000000" text-anchor="middle">FEC · 发送权 · 队列</text>
+
+  <!-- Layer 5: 无线收发层 -->
+  <rect x="23" y="592" width="441" height="86" rx="8" fill="#ECEEF2" stroke="#111111" stroke-width="2.4"/>
+  <text x="243" y="628" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">无线收发层</text>
+  <text x="243" y="660" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="normal" fill="#000000" text-anchor="middle">原始帧注入 · monitor 接收</text>
+
+  <!-- ==================== MIDDLE: 参数服务端 ==================== -->
+  <!-- Outer Box -->
+  <rect x="625" y="138" width="242" height="346" rx="10" fill="#FFFFFF" stroke="#111111" stroke-width="2.4"/>
+  
+  <!-- Server Header & Icon -->
+  <text x="725" y="177" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="bold" fill="#000000" text-anchor="middle">参数服务端</text>
+  <!-- Mini Server Chassis Icon -->
+  <g transform="translate(812, 151)">
+    <rect x="0" y="0" width="23" height="32" rx="3" fill="#FFFFFF" stroke="#222222" stroke-width="1.8"/>
+    <line x1="4" y1="7" x2="19" y2="7" stroke="#222222" stroke-width="1.8"/>
+    <line x1="4" y1="13" x2="19" y2="13" stroke="#222222" stroke-width="1.8"/>
+    <line x1="6" y1="22" x2="6" y2="26" stroke="#222222" stroke-width="1.8"/>
+    <line x1="10" y1="22" x2="10" y2="26" stroke="#222222" stroke-width="1.8"/>
+    <line x1="14" y1="22" x2="14" y2="26" stroke="#222222" stroke-width="1.8"/>
+  </g>
+
+  <!-- Server Inner Tint Box -->
+  <rect x="635" y="196" width="222" height="276" rx="8" fill="#EBF0F5"/>
+
+  <!-- Inside Box 1: 全局模型 -->
+  <rect x="678" y="222" width="144" height="56" rx="8" fill="#D9E2EC" stroke="#1E3A8A" stroke-width="2.2"/>
+  <text x="750" y="258" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">全局模型</text>
+
+  <!-- Inside Box 2: ④ 全局聚合 -->
+  <rect x="658" y="414" width="170" height="52" rx="8" fill="#D9E2EC" stroke="#1E3A8A" stroke-width="2.2"/>
+  <text x="743" y="448" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">④ 全局聚合</text>
+
+  <!-- Arrows Inside 参数服务端 -->
+  <!-- Center Arrow: 下一轮 -->
+  <line x1="746" y1="414" x2="746" y2="282" stroke="#2463EB" stroke-width="2.4" marker-end="url(#arrow-blue)"/>
+  <text x="797" y="348" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#000000" text-anchor="middle">下一轮</text>
+
+  <!-- Loop: right branch into 全局聚合 -->
+  <path d="M 845,250 L 845,440 L 832,440" fill="none" stroke="#2463EB" stroke-width="2.4" marker-end="url(#arrow-blue)"/>
+
+  <!-- Loop: left branch from 全局聚合 into 全局模型 -->
+  <path d="M 658,440 L 642,440 L 642,250 L 674,250" fill="none" stroke="#2463EB" stroke-width="2.4" marker-end="url(#arrow-blue)"/>
+
+  <!-- ==================== RIGHT SIDE: 客户端 STACK ==================== -->
+  <!-- Card 3 (Back) -->
+  <rect x="1100" y="178" width="280" height="318" rx="10" fill="#ECEEF2" stroke="#888888" stroke-width="1.8"/>
+  <!-- Card 2 (Middle) -->
+  <rect x="1080" y="195" width="280" height="318" rx="10" fill="#ECEEF2" stroke="#666666" stroke-width="1.8"/>
+  <!-- Card 1 (Front) -->
+  <rect x="1060" y="215" width="280" height="318" rx="10" fill="#FFFFFF" stroke="#111111" stroke-width="2.4"/>
+
+  <!-- Front Card Header -->
+  <text x="1200" y="254" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="bold" fill="#000000" text-anchor="middle">客户端 1···N</text>
+
+  <!-- Front Card Inner Shading -->
+  <rect x="1075" y="274" width="250" height="244" rx="8" fill="#EBF0F5"/>
+
+  <!-- Global Model Box in Client -->
+  <rect x="1073" y="290" width="72" height="74" rx="8" fill="#D9E2EC" stroke="#111111" stroke-width="2"/>
+  <text x="1109" y="322" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="bold" fill="#000000" text-anchor="middle">全局</text>
+  <text x="1109" y="348" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="bold" fill="#000000" text-anchor="middle">模型</text>
+
+  <!-- Local Data Box in Client -->
+  <rect x="1073" y="380" width="72" height="74" rx="8" fill="#ECEEF2" stroke="#111111" stroke-width="2"/>
+  <text x="1109" y="412" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="bold" fill="#000000" text-anchor="middle">本地</text>
+  <text x="1109" y="438" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="bold" fill="#000000" text-anchor="middle">数据</text>
+
+  <!-- Local Training Pill in Client -->
+  <rect x="1173" y="318" width="65" height="98" rx="15" fill="#ECEEF2" stroke="#111111" stroke-width="2"/>
+  <text x="1205" y="345" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">②</text>
+  <text x="1205" y="375" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="bold" fill="#000000" text-anchor="middle">本地</text>
+  <text x="1205" y="402" font-family="system-ui, -apple-system, sans-serif" font-size="19" font-weight="bold" fill="#000000" text-anchor="middle">训练</text>
+
+  <!-- Model Update Box in Client -->
+  <rect x="1257" y="335" width="74" height="75" rx="8" fill="#FDE8E0" stroke="#C05621" stroke-width="2.4"/>
+  <text x="1294" y="368" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#000000" text-anchor="middle">模型</text>
+  <text x="1294" y="396" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="bold" fill="#000000" text-anchor="middle">更新</text>
+
+  <!-- Client Inner Dotted/Dashed Arrows -->
+  <path d="M 1145,327 Q 1158,327 1169,350" fill="none" stroke="#333333" stroke-width="1.8" stroke-dasharray="3,3" marker-end="url(#arrow-dark)"/>
+  <path d="M 1145,417 Q 1158,417 1169,385" fill="none" stroke="#333333" stroke-width="1.8" stroke-dasharray="3,3" marker-end="url(#arrow-dark)"/>
+  <line x1="1238" y1="367" x2="1253" y2="367" stroke="#333333" stroke-width="1.8" stroke-dasharray="3,3" marker-end="url(#arrow-dark)"/>
+
+  <!-- ==================== CONNECTING ARROWS & LABELS ==================== -->
+  <!-- 1. Main Blue Forward Arrow: ① 发布全局模型 -->
+  <line x1="822" y1="250" x2="1056" y2="250" stroke="#2463EB" stroke-width="2.5" marker-end="url(#arrow-blue)"/>
+  <text x="965" y="210" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">① 发布全局模型</text>
+  <text x="965" y="285" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="bold" fill="#000000" text-anchor="middle">UFTP</text>
+  <text x="965" y="360" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">无线链路</text>
+
+  <!-- 2. Orange Feedback Arrow: ③ 提交模型更新 -->
+  <path d="M 1294,410 L 1294,562 L 746,562 L 746,482" fill="none" stroke="#C85A17" stroke-width="2.6" marker-end="url(#arrow-orange)"/>
+  <text x="970" y="542" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">③ 提交模型更新</text>
+  <text x="970" y="597" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">HTTP PUT/TCP</text>
+
+  <!-- 3. Bottom Gray Dashed Wireless Link -->
+  <path d="M 483,618 L 1294,618 L 1294,562" fill="none" stroke="#888888" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="548" y="592" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">无线链路</text>
+
+  <!-- 4. Dashed line from Layer 1/2 to 参数服务端 -->
+  <path d="M 462,164 L 545,164 L 545,250 L 621,250" fill="none" stroke="#888888" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrow-gray)"/>
+
+  <!-- 5. Dashed lines & protocol text between Layer 3 and 参数服务端 -->
+  <path d="M 462,352 L 486,352 L 486,396 L 508,396" fill="none" stroke="#888888" stroke-width="2" stroke-dasharray="5,4"/>
+  <path d="M 570,396 L 621,396" fill="none" stroke="#888888" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrow-gray)"/>
+  <text x="539" y="362" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">UFTP</text>
+  <text x="539" y="403" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">- HTTP -</text>
+  <text x="539" y="444" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="bold" fill="#000000" text-anchor="middle">PUT/TCP</text>
+</svg>

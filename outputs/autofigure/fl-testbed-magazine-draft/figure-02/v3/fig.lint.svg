@@ -1,0 +1,131 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 112" width="240pt" height="112pt" font-family="'TeX Gyre Heros', 'Source Han Sans CN', sans-serif" font-size="6.5" fill="#25313c" data-spec="wfb-fl-figure2-v3" data-spec-version="3">
+  <defs>
+    <marker id="arrow-control" viewBox="0 0 5 5" refX="4.5" refY="2.5" markerWidth="4.5" markerHeight="4.5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0.5 L4.5 2.5 L0 4.5 Z" fill="#596571"/>
+    </marker>
+    <marker id="arrow-retained" viewBox="0 0 5 5" refX="4.5" refY="2.5" markerWidth="4.5" markerHeight="4.5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0.6 0.6 L4.4 2.5 L0.6 4.4" fill="none" stroke="#7a8791" stroke-width=".65" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-axis" viewBox="0 0 5 5" refX="4.5" refY="2.5" markerWidth="4.5" markerHeight="4.5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0.5 L4.5 2.5 L0 4.5 Z" fill="#596571"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="240" height="112" fill="#ffffff"/>
+  <g id="a:switch-gap-1" data-kind="annotation" data-ref="switch-gap">
+    <rect x="89" y="29.5" width="5" height="76" fill="#eef1f3"/>
+  </g>
+  <g id="a:switch-gap-2" data-kind="annotation" data-ref="switch-gap">
+    <rect x="128" y="29.5" width="5" height="76" fill="#eef1f3"/>
+  </g>
+  <g id="a:switch-gap-3" data-kind="annotation" data-ref="switch-gap">
+    <rect x="180" y="29.5" width="5" height="76" fill="#eef1f3"/>
+  </g>
+  <g id="a:switch-gap-4" data-kind="annotation" data-ref="switch-gap">
+    <rect x="219" y="29.5" width="5" height="76" fill="#eef1f3"/>
+  </g>
+  <g id="l:server" data-kind="lane" data-role="existing">
+    <rect x="48" y="8" width="187" height="18" fill="#ffffff" fill-opacity="0"/>
+    <text x="21.50" y="18.08" font-size="6.8" text-anchor="middle" fill="#25313c" font-weight="bold">服务端</text>
+    <path d="M50 17 H235" fill="none" stroke="#596571" stroke-width=".65" marker-end="url(#arrow-axis)"/>
+  </g>
+  <g id="l:client-c1" data-kind="lane" data-role="existing">
+    <rect x="50" y="29" width="183" height="18" fill="#ffffff" fill-opacity="0"/>
+    <text x="23.50" y="40.47" font-size="6.5" text-anchor="middle" fill="#25313c">客户端 C1</text>
+    <line x1="219" y1="38" x2="233" y2="38" stroke="#c8d0d6" stroke-width=".45"/>
+  </g>
+  <g id="l:client-c2" data-kind="lane" data-role="existing">
+    <rect x="50" y="56" width="183" height="18" fill="#ffffff" fill-opacity="0"/>
+    <text x="23.50" y="67.47" font-size="6.5" text-anchor="middle" fill="#25313c">客户端 C2</text>
+    <line x1="50" y1="65" x2="94" y2="65" stroke="#c8d0d6" stroke-width=".45"/>
+    <line x1="128" y1="65" x2="233" y2="65" stroke="#c8d0d6" stroke-width=".45"/>
+  </g>
+  <g id="l:client-cn" data-kind="lane" data-role="existing">
+    <rect x="50" y="87" width="183" height="18" fill="#ffffff" fill-opacity="0"/>
+    <text x="23.50" y="98.47" font-size="6.5" text-anchor="middle" fill="#25313c">客户端 CN</text>
+    <line x1="50" y1="96" x2="146" y2="96" stroke="#c8d0d6" stroke-width=".45"/>
+    <line x1="180" y1="96" x2="233" y2="96" stroke="#c8d0d6" stroke-width=".45"/>
+  </g>
+  <g id="a:omitted-turns" data-kind="annotation">
+    <circle cx="23.5" cy="76.5" r=".75" fill="#596571"/>
+    <circle cx="23.5" cy="80.5" r=".75" fill="#596571"/>
+    <circle cx="23.5" cy="84.5" r=".75" fill="#596571"/>
+    <circle cx="134" cy="80.5" r=".75" fill="#7a8791"/>
+    <circle cx="138" cy="80.5" r=".75" fill="#7a8791"/>
+    <circle cx="142" cy="80.5" r=".75" fill="#7a8791"/>
+  </g>
+  <g id="n:grant-source-c1-first" data-kind="node" data-parent="server" data-role="existing">
+    <circle cx="58" cy="17" r="1.35" fill="#ffffff" stroke="#596571" stroke-width=".6"/>
+  </g>
+  <g id="e:grant-c1-first" data-kind="edge" data-from="grant-source-c1-first" data-to="window-c1-first" data-edge-kind="control">
+    <path d="M58 18.5 V30.5" fill="none" stroke="#596571" stroke-width=".65" marker-end="url(#arrow-control)"/>
+  </g>
+  <g id="n:grant-source-c2" data-kind="node" data-parent="server" data-role="existing">
+    <circle cx="97" cy="17" r="1.35" fill="#ffffff" stroke="#596571" stroke-width=".6"/>
+  </g>
+  <g id="e:grant-c2" data-kind="edge" data-from="grant-source-c2" data-to="window-c2" data-edge-kind="control">
+    <path d="M97 18.5 V57.5" fill="none" stroke="#596571" stroke-width=".65" marker-end="url(#arrow-control)"/>
+  </g>
+  <g id="n:grant-source-cn" data-kind="node" data-parent="server" data-role="existing">
+    <circle cx="149" cy="17" r="1.35" fill="#ffffff" stroke="#596571" stroke-width=".6"/>
+  </g>
+  <g id="e:grant-cn" data-kind="edge" data-from="grant-source-cn" data-to="window-cn" data-edge-kind="control">
+    <path d="M149 18.5 V88.5" fill="none" stroke="#596571" stroke-width=".65" marker-end="url(#arrow-control)"/>
+  </g>
+  <g id="n:grant-source-c1-next" data-kind="node" data-parent="server" data-role="existing">
+    <circle cx="188" cy="17" r="1.35" fill="#ffffff" stroke="#596571" stroke-width=".6"/>
+  </g>
+  <g id="e:grant-c1-next" data-kind="edge" data-from="grant-source-c1-next" data-to="window-c1-next" data-edge-kind="control">
+    <path d="M188 18.5 V30.5" fill="none" stroke="#596571" stroke-width=".65" marker-end="url(#arrow-control)"/>
+  </g>
+  <g id="e:retained-data" data-kind="edge" data-from="window-c1-first" data-to="window-c1-next" data-edge-kind="feedback">
+    <path d="M89 38 H185" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+    <path d="M89 38 H185" fill="none" stroke="#7a8791" stroke-width=".7" stroke-dasharray="2.6 2.1" marker-end="url(#arrow-retained)"/>
+  </g>
+  <g id="n:window-c1-first" data-kind="node" data-parent="client-c1" data-role="novel">
+    <rect x="55" y="31.5" width="34" height="13" fill="#326b9b" stroke="#28597f" stroke-width=".5"/>
+    <text x="72.00" y="40.39" font-size="6.3" text-anchor="middle" fill="#ffffff">发送</text>
+  </g>
+  <g id="n:window-c2" data-kind="node" data-parent="client-c2" data-role="novel">
+    <rect x="94" y="58.5" width="34" height="13" fill="#326b9b" stroke="#28597f" stroke-width=".5"/>
+    <text x="111.00" y="67.39" font-size="6.3" text-anchor="middle" fill="#ffffff">发送</text>
+  </g>
+  <g id="n:window-cn" data-kind="node" data-parent="client-cn" data-role="novel">
+    <rect x="146" y="89.5" width="34" height="13" fill="#326b9b" stroke="#28597f" stroke-width=".5"/>
+    <text x="163.00" y="98.39" font-size="6.3" text-anchor="middle" fill="#ffffff">发送</text>
+  </g>
+  <g id="n:window-c1-next" data-kind="node" data-parent="client-c1" data-role="novel">
+    <rect x="185" y="31.5" width="34" height="13" fill="#326b9b" stroke="#28597f" stroke-width=".5"/>
+    <text x="202.00" y="40.39" font-size="6.3" text-anchor="middle" fill="#ffffff">继续发送</text>
+  </g>
+  <g id="a:grant-label" data-kind="annotation" data-attached-to="grant-c1-first">
+    <rect x="43" y="1.5" width="30" height="9.5" fill="#ffffff"/>
+    <text x="58.00" y="8.61" font-size="6.2" text-anchor="middle" fill="#596571">发送许可</text>
+  </g>
+  <g id="a:retained-label" data-kind="annotation" data-attached-to="retained-data">
+    <rect x="99" y="33.3" width="46" height="9.3" fill="#ffffff"/>
+    <text x="122.00" y="40.23" font-size="6" text-anchor="middle" fill="#596571">未发完数据保留</text>
+  </g>
+  <g id="a:switch-gap" data-kind="annotation" data-attached-to="switch-gap-1">
+    <rect x="45.5" y="74.5" width="42.5" height="10" fill="#ffffff"/>
+    <text x="66.75" y="81.82" font-size="6.1" text-anchor="middle" fill="#596571">窗口切换间隔</text>
+    <path d="M88 79.5 H91.5" fill="none" stroke="#7a8791" stroke-width=".6"/>
+    <circle cx="91.5" cy="79.5" r=".8" fill="#7a8791"/>
+  </g>
+  <g id="a:time-axis" data-kind="annotation" data-attached-to="server">
+    <rect x="214" y="19" width="17" height="9.5" fill="#ffffff"/>
+    <text x="222.50" y="26.07" font-size="6.1" text-anchor="middle" fill="#596571">时间</text>
+  </g>
+<g id="lint-overlay" pointer-events="none" font-family="Arimo, Arial, sans-serif">
+<rect x="55.50" y="16.00" width="5.00" height="5.00" fill="#ff8c00" fill-opacity="0.12" stroke="#ff8c00" stroke-width="0.6" stroke-dasharray="1.5 1"/>
+<text x="56.00" y="15.50" font-size="3.5" fill="#ff8c00">1 edge.tail-near-line</text>
+<rect x="94.50" y="16.00" width="5.00" height="5.00" fill="#ff8c00" fill-opacity="0.12" stroke="#ff8c00" stroke-width="0.6" stroke-dasharray="1.5 1"/>
+<text x="95.00" y="24.50" font-size="3.5" fill="#ff8c00">2 edge.tail-near-line</text>
+<rect x="146.50" y="16.00" width="5.00" height="5.00" fill="#ff8c00" fill-opacity="0.12" stroke="#ff8c00" stroke-width="0.6" stroke-dasharray="1.5 1"/>
+<text x="147.00" y="15.50" font-size="3.5" fill="#ff8c00">3 edge.tail-near-line</text>
+<rect x="185.50" y="16.00" width="5.00" height="5.00" fill="#ff8c00" fill-opacity="0.12" stroke="#ff8c00" stroke-width="0.6" stroke-dasharray="1.5 1"/>
+<text x="186.00" y="24.50" font-size="3.5" fill="#ff8c00">4 edge.tail-near-line</text>
+<rect x="100.50" y="34.45" width="43.00" height="7.00" fill="#ff8c00" fill-opacity="0.12" stroke="#ff8c00" stroke-width="0.6" stroke-dasharray="1.5 1"/>
+<text x="101.00" y="33.95" font-size="3.5" fill="#ff8c00">5 overlap.text-line</text>
+</g>
+</svg>

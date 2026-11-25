@@ -1,0 +1,1319 @@
+{
+  "id": "https://openalex.org/W3004277316",
+  "doi": "https://doi.org/10.1109/mcom.001.1900103",
+  "title": "Toward an Intelligent Edge: Wireless Communication Meets Machine Learning",
+  "display_name": "Toward an Intelligent Edge: Wireless Communication Meets Machine Learning",
+  "alternate_titles": [],
+  "publication_year": 2020,
+  "publication_date": "2020-01-01",
+  "ids": {
+    "openalex": "https://openalex.org/W3004277316",
+    "doi": "https://doi.org/10.1109/mcom.001.1900103",
+    "mag": "3004277316"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "doi:10.1109/mcom.001.1900103",
+    "doi": "https://doi.org/10.1109/mcom.001.1900103",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/mcom.001.1900103",
+    "pdf_url": null,
+    "source": {
+      "id": "https://openalex.org/S158797327",
+      "display_name": "IEEE Communications Magazine",
+      "issn_l": "0163-6804",
+      "issn": [
+        "0163-6804",
+        "1558-1896"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "dongbi-a",
+        "jufo-2",
+        "norway-2",
+        "poland-200",
+        "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+        "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+        "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IEEE Communications Magazine",
+    "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+    "https://openalex.org/W3004277316"
+  ],
+  "child_works_count": 0,
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+    "arxiv",
+    "crossref",
+    "datacite"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://eprints.gla.ac.uk/320744/1/320744.pdf",
+    "any_repository_has_fulltext": true
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5004583148",
+        "display_name": "Guangxu Zhu",
+        "orcid": "https://orcid.org/0000-0001-9532-9201",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-9532-9201"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I889458895",
+          "display_name": "University of Hong Kong",
+          "ror": "https://ror.org/02zhqgq86",
+          "country_code": "HK",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I889458895"
+          ]
+        }
+      ],
+      "countries": [
+        "HK"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Guangxu Zhu",
+      "raw_affiliation_strings": [
+        "University of Hong Kong, Hong Kong, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "University of Hong Kong, Hong Kong, China",
+          "institution_ids": [
+            "https://openalex.org/I889458895"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5038776407",
+        "display_name": "Dongzhu Liu",
+        "orcid": "https://orcid.org/0000-0001-7820-9531",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-7820-9531"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I889458895",
+          "display_name": "University of Hong Kong",
+          "ror": "https://ror.org/02zhqgq86",
+          "country_code": "HK",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I889458895"
+          ]
+        }
+      ],
+      "countries": [
+        "HK"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Dongzhu Liu",
+      "raw_affiliation_strings": [
+        "University of Hong Kong, Hong Kong, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "University of Hong Kong, Hong Kong, China",
+          "institution_ids": [
+            "https://openalex.org/I889458895"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5100352494",
+        "display_name": "Yuqing Du",
+        "orcid": "https://orcid.org/0000-0002-9147-656X",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-9147-656X"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I889458895",
+          "display_name": "University of Hong Kong",
+          "ror": "https://ror.org/02zhqgq86",
+          "country_code": "HK",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I889458895"
+          ]
+        }
+      ],
+      "countries": [
+        "HK"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Yuqing Du",
+      "raw_affiliation_strings": [
+        "University of Hong Kong, Hong Kong, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "University of Hong Kong, Hong Kong, China",
+          "institution_ids": [
+            "https://openalex.org/I889458895"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5010397043",
+        "display_name": "Changsheng You",
+        "orcid": "https://orcid.org/0000-0003-3245-9361",
+        "observed_orcids": [
+          "https://orcid.org/0000-0003-3245-9361"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I165932596",
+          "display_name": "National University of Singapore",
+          "ror": "https://ror.org/01tgyzw49",
+          "country_code": "SG",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I165932596"
+          ]
+        }
+      ],
+      "countries": [
+        "SG"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Changsheng You",
+      "raw_affiliation_strings": [
+        "National University of Singapore, Singapore, Singapore"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "National University of Singapore, Singapore, Singapore",
+          "institution_ids": [
+            "https://openalex.org/I165932596"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5100433167",
+        "display_name": "Jun Zhang",
+        "orcid": "https://orcid.org/0000-0002-5222-1898",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-5222-1898",
+          "https://orcid.org/0000-0001-7686-2000"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I14243506",
+          "display_name": "Hong Kong Polytechnic University",
+          "ror": "https://ror.org/0030zas98",
+          "country_code": "HK",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I14243506"
+          ]
+        }
+      ],
+      "countries": [
+        "HK"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Jun Zhang",
+      "raw_affiliation_strings": [
+        "Hong Kong Polytechnic University, Hong Kong, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Hong Kong Polytechnic University, Hong Kong, China",
+          "institution_ids": [
+            "https://openalex.org/I14243506"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5007131492",
+        "display_name": "Kaibin Huang",
+        "orcid": "https://orcid.org/0000-0001-8773-4629",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-8773-4629"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I889458895",
+          "display_name": "University of Hong Kong",
+          "ror": "https://ror.org/02zhqgq86",
+          "country_code": "HK",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I889458895"
+          ]
+        }
+      ],
+      "countries": [
+        "HK"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Kaibin Huang",
+      "raw_affiliation_strings": [
+        "University of Hong Kong, Hong Kong, China"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "University of Hong Kong, Hong Kong, China",
+          "institution_ids": [
+            "https://openalex.org/I889458895"
+          ]
+        }
+      ]
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 2,
+  "institutions_distinct_count": 3,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": {
+    "value": 2995,
+    "currency": "USD",
+    "value_usd": 2995
+  },
+  "apc_paid": null,
+  "fwci": 44.873,
+  "has_fulltext": true,
+  "cited_by_count": 713,
+  "citation_normalized_percentile": {
+    "value": 0.99968472,
+    "is_in_top_1_percent": true,
+    "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+    "min": 95,
+    "max": 100
+  },
+  "biblio": {
+    "volume": "58",
+    "issue": "1",
+    "first_page": "19",
+    "last_page": "25"
+  },
+  "is_retracted": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T10273",
+    "display_name": "IoT and Edge/Fog Computing",
+    "score": 0.9984999895095825,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1705",
+      "display_name": "Computer Networks and Communications"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T10273",
+      "display_name": "IoT and Edge/Fog Computing",
+      "score": 0.9984999895095825,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1705",
+        "display_name": "Computer Networks and Communications"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10764",
+      "display_name": "Privacy-Preserving Technologies in Data",
+      "score": 0.00019999999494757503,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1702",
+        "display_name": "Artificial Intelligence"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T11458",
+      "display_name": "Advanced Wireless Communication Technologies",
+      "score": 9.999999747378752e-05,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2208",
+        "display_name": "Electrical and Electronic Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/edge-learning",
+      "display_name": "edge machine learning",
+      "score": 0.9129999876022339
+    },
+    {
+      "id": "https://openalex.org/keywords/mobile-edge-computing",
+      "display_name": "mobile edge computing",
+      "score": 0.7300000190734863
+    },
+    {
+      "id": "https://openalex.org/keywords/edge-devices",
+      "display_name": "edge devices",
+      "score": 0.531000018119812
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.8469549417495728
+    },
+    {
+      "id": "https://openalex.org/C2778456923",
+      "wikidata": "https://www.wikidata.org/wiki/Q5337692",
+      "display_name": "Edge computing",
+      "level": 3,
+      "score": 0.7473192811012268
+    },
+    {
+      "id": "https://openalex.org/C162307627",
+      "wikidata": "https://www.wikidata.org/wiki/Q204833",
+      "display_name": "Enhanced Data Rates for GSM Evolution",
+      "level": 2,
+      "score": 0.6767206788063049
+    },
+    {
+      "id": "https://openalex.org/C138236772",
+      "wikidata": "https://www.wikidata.org/wiki/Q25098575",
+      "display_name": "Edge device",
+      "level": 3,
+      "score": 0.6727378964424133
+    },
+    {
+      "id": "https://openalex.org/C555944384",
+      "wikidata": "https://www.wikidata.org/wiki/Q249",
+      "display_name": "Wireless",
+      "level": 2,
+      "score": 0.5898277759552002
+    },
+    {
+      "id": "https://openalex.org/C108037233",
+      "wikidata": "https://www.wikidata.org/wiki/Q11375",
+      "display_name": "Wireless network",
+      "level": 3,
+      "score": 0.4346473813056946
+    },
+    {
+      "id": "https://openalex.org/C186967261",
+      "wikidata": "https://www.wikidata.org/wiki/Q5082128",
+      "display_name": "Mobile device",
+      "level": 2,
+      "score": 0.4339519739151001
+    },
+    {
+      "id": "https://openalex.org/C49774154",
+      "wikidata": "https://www.wikidata.org/wiki/Q131765",
+      "display_name": "Multimedia",
+      "level": 1,
+      "score": 0.3747326135635376
+    },
+    {
+      "id": "https://openalex.org/C120314980",
+      "wikidata": "https://www.wikidata.org/wiki/Q180634",
+      "display_name": "Distributed computing",
+      "level": 1,
+      "score": 0.34023404121398926
+    },
+    {
+      "id": "https://openalex.org/C76155785",
+      "wikidata": "https://www.wikidata.org/wiki/Q418",
+      "display_name": "Telecommunications",
+      "level": 1,
+      "score": 0.3004646897315979
+    },
+    {
+      "id": "https://openalex.org/C79974875",
+      "wikidata": "https://www.wikidata.org/wiki/Q483639",
+      "display_name": "Cloud computing",
+      "level": 2,
+      "score": 0.2128300666809082
+    },
+    {
+      "id": "https://openalex.org/C136764020",
+      "wikidata": "https://www.wikidata.org/wiki/Q466",
+      "display_name": "World Wide Web",
+      "level": 1,
+      "score": 0.15175864100456238
+    },
+    {
+      "id": "https://openalex.org/C111919701",
+      "wikidata": "https://www.wikidata.org/wiki/Q9135",
+      "display_name": "Operating system",
+      "level": 1,
+      "score": 0.11041837930679321
+    }
+  ],
+  "mesh": [],
+  "locations_count": 6,
+  "locations": [
+    {
+      "id": "doi:10.1109/mcom.001.1900103",
+      "doi": "https://doi.org/10.1109/mcom.001.1900103",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1109/mcom.001.1900103",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S158797327",
+        "display_name": "IEEE Communications Magazine",
+        "issn_l": "0163-6804",
+        "issn": [
+          "0163-6804",
+          "1558-1896"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "listed_in": [
+          "anvur-scientific",
+          "cwts-core",
+          "dongbi-a",
+          "jufo-2",
+          "norway-2",
+          "poland-200",
+          "russia-white-list-1"
+        ],
+        "host_organization": "https://openalex.org/P4310319808",
+        "host_organization_name": "Institute of Electrical and Electronics Engineers",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310319808"
+        ],
+        "host_organization_lineage_names": [
+          "Institute of Electrical and Electronics Engineers"
+        ],
+        "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "IEEE Communications Magazine",
+      "raw_type": "journal-article"
+    },
+    {
+      "id": "pmh:oai:hub.hku.hk:10722/290907",
+      "doi": null,
+      "is_oa": false,
+      "landing_page_url": "http://hdl.handle.net/10722/290907",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4377196271",
+        "display_name": "The HKU Scholars Hub (University of Hong Kong)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I889458895",
+        "host_organization_name": "University of Hong Kong",
+        "host_organization_lineage": [
+          "https://openalex.org/I889458895"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": null,
+      "raw_type": "Article"
+    },
+    {
+      "id": "pmh:oai:eprints.gla.ac.uk:320744",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://eprints.gla.ac.uk/320744/1/320744.pdf",
+      "pdf_url": "https://eprints.gla.ac.uk/320744/1/320744.pdf",
+      "source": {
+        "id": "https://openalex.org/S4210235606",
+        "display_name": "ENLIGHTEN (Jurnal Bimbingan dan Konseling Islam)",
+        "issn_l": "2622-8912",
+        "issn": [
+          "2622-8912",
+          "2622-8920"
+        ],
+        "is_oa": true,
+        "is_in_doaj": true,
+        "is_core": false,
+        "listed_in": [
+          "doaj"
+        ],
+        "host_organization": "https://openalex.org/I4405259220",
+        "host_organization_name": "Institut Agama Islam Negeri Langsa",
+        "host_organization_lineage": [
+          "https://openalex.org/I4405259220"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "journal"
+      },
+      "license": "cc-by-sa",
+      "license_id": "https://openalex.org/licenses/cc-by-sa",
+      "version": "acceptedVersion",
+      "is_accepted": true,
+      "is_published": false,
+      "raw_source_name": "",
+      "raw_type": "Articles"
+    },
+    {
+      "id": "pmh:oai:arXiv.org:1809.00343",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "http://arxiv.org/abs/1809.00343",
+      "pdf_url": "https://arxiv.org/pdf/1809.00343",
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv (Cornell University)",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I205783295",
+        "host_organization_name": "Cornell University",
+        "host_organization_lineage": [
+          "https://openalex.org/I205783295"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "text"
+    },
+    {
+      "id": "pmh:oai:kclpure.kcl.ac.uk:openaire/f5843781-14d4-40a3-b4fb-c3b403fe62ea",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://kclpure.kcl.ac.uk/portal/en/publications/f5843781-14d4-40a3-b4fb-c3b403fe62ea",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306400216",
+        "display_name": "Research Portal (King's College London)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I183935753",
+        "host_organization_name": "King's College London",
+        "host_organization_lineage": [
+          "https://openalex.org/I183935753"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": "other-oa",
+      "license_id": "https://openalex.org/licenses/other-oa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "Zhu, G, Liu, D, Du, Y, You, C, Zhang, J & Huang, K 2020, 'Toward an Intelligent Edge : Wireless Communication Meets Machine Learning', IEEE COMMUNICATIONS MAGAZINE, vol. 58, no. 1, 8970161, pp. 19-25. https://doi.org/10.1109/MCOM.001.1900103",
+      "raw_type": "info:eu-repo/semantics/article"
+    },
+    {
+      "id": "doi:10.48550/arxiv.1809.00343",
+      "doi": "https://doi.org/10.48550/arxiv.1809.00343",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.48550/arxiv.1809.00343",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306400194",
+        "display_name": "arXiv (Cornell University)",
+        "issn_l": "2331-8422",
+        "issn": [
+          "2331-8422"
+        ],
+        "is_oa": true,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I205783295",
+        "host_organization_name": "Cornell University",
+        "host_organization_lineage": [
+          "https://openalex.org/I205783295"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": null,
+      "license_id": null,
+      "version": null,
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "Preprint"
+    }
+  ],
+  "best_oa_location": {
+    "id": "pmh:oai:eprints.gla.ac.uk:320744",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://eprints.gla.ac.uk/320744/1/320744.pdf",
+    "pdf_url": "https://eprints.gla.ac.uk/320744/1/320744.pdf",
+    "source": {
+      "id": "https://openalex.org/S4210235606",
+      "display_name": "ENLIGHTEN (Jurnal Bimbingan dan Konseling Islam)",
+      "issn_l": "2622-8912",
+      "issn": [
+        "2622-8912",
+        "2622-8920"
+      ],
+      "is_oa": true,
+      "is_in_doaj": true,
+      "is_core": false,
+      "listed_in": [
+        "doaj"
+      ],
+      "host_organization": "https://openalex.org/I4405259220",
+      "host_organization_name": "Institut Agama Islam Negeri Langsa",
+      "host_organization_lineage": [
+        "https://openalex.org/I4405259220"
+      ],
+      "host_organization_lineage_names": [],
+      "type": "journal"
+    },
+    "license": "cc-by-sa",
+    "license_id": "https://openalex.org/licenses/cc-by-sa",
+    "version": "acceptedVersion",
+    "is_accepted": true,
+    "is_published": false,
+    "raw_source_name": "",
+    "raw_type": "Articles"
+  },
+  "sustainable_development_goals": [
+    {
+      "score": 0.7207000255584717,
+      "id": "https://metadata.un.org/sdg/9",
+      "display_name": "Industry, innovation and infrastructure"
+    }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+    "pdf": true,
+    "grobid_xml": true
+  },
+  "content_urls": {
+    "pdf": "https://content.openalex.org/works/W3004277316.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W3004277316.grobid-xml"
+  },
+  "referenced_works_count": 18,
+  "referenced_works": [
+    "https://openalex.org/W2010753958",
+    "https://openalex.org/W2152240655",
+    "https://openalex.org/W2263490141",
+    "https://openalex.org/W2541884796",
+    "https://openalex.org/W2565448914",
+    "https://openalex.org/W2624989916",
+    "https://openalex.org/W2774000609",
+    "https://openalex.org/W2784711283",
+    "https://openalex.org/W2786070938",
+    "https://openalex.org/W2791175987",
+    "https://openalex.org/W2793925626",
+    "https://openalex.org/W2861117319",
+    "https://openalex.org/W2914331073",
+    "https://openalex.org/W2944099577",
+    "https://openalex.org/W2964169433",
+    "https://openalex.org/W2971327324",
+    "https://openalex.org/W2975064142",
+    "https://openalex.org/W4206723194"
+  ],
+  "related_works": [
+    "https://openalex.org/W2993685881",
+    "https://openalex.org/W3120072747",
+    "https://openalex.org/W2936643080",
+    "https://openalex.org/W4399087332",
+    "https://openalex.org/W3034739517",
+    "https://openalex.org/W4365420325",
+    "https://openalex.org/W7166567226",
+    "https://openalex.org/W4388283387",
+    "https://openalex.org/W7132856345"
+  ],
+  "abstract_inverted_index": {
+    "The": [
+      0
+    ],
+    "recent": [
+      1
+    ],
+    "revival": [
+      2
+    ],
+    "of": [
+      3,
+      10,
+      29,
+      38,
+      123,
+      161,
+      183
+    ],
+    "AI": [
+      4
+    ],
+    "is": [
+      5,
+      24,
+      87,
+      104
+    ],
+    "revolutionizing": [
+      6
+    ],
+    "almost": [
+      7
+    ],
+    "every": [
+      8
+    ],
+    "branch": [
+      9
+    ],
+    "science": [
+      11
+    ],
+    "and": [
+      12,
+      20,
+      72,
+      78,
+      113,
+      133,
+      139,
+      144,
+      147
+    ],
+    "technology.": [
+      13
+    ],
+    "Given": [
+      14
+    ],
+    "the": [
+      15,
+      36,
+      90,
+      108,
+      115,
+      136,
+      181
+    ],
+    "ubiquitous": [
+      16
+    ],
+    "smart": [
+      17
+    ],
+    "mobile": [
+      18,
+      109
+    ],
+    "gadgets": [
+      19
+    ],
+    "IoT": [
+      21
+    ],
+    "devices,": [
+      22
+    ],
+    "it": [
+      23
+    ],
+    "expected": [
+      25
+    ],
+    "that": [
+      26
+    ],
+    "a": [
+      27,
+      61,
+      120,
+      158
+    ],
+    "majority": [
+      28
+    ],
+    "intelligent": [
+      30
+    ],
+    "applications": [
+      31,
+      55
+    ],
+    "will": [
+      32
+    ],
+    "be": [
+      33
+    ],
+    "deployed": [
+      34
+    ],
+    "at": [
+      35,
+      56,
+      99
+    ],
+    "edge": [
+      37,
+      58,
+      66,
+      85,
+      101,
+      110,
+      124,
+      137,
+      168
+    ],
+    "wireless": [
+      39,
+      76,
+      165
+    ],
+    "networks.": [
+      40
+    ],
+    "This": [
+      41,
+      103,
+      155
+    ],
+    "trend": [
+      42
+    ],
+    "has": [
+      43,
+      68
+    ],
+    "generated": [
+      44
+    ],
+    "strong": [
+      45
+    ],
+    "interest": [
+      46
+    ],
+    "in": [
+      47,
+      84,
+      167
+    ],
+    "realizing": [
+      48
+    ],
+    "an": [
+      49
+    ],
+    "\"intelligent": [
+      50
+    ],
+    "edge\"": [
+      51
+    ],
+    "to": [
+      52,
+      88,
+      179
+    ],
+    "support": [
+      53
+    ],
+    "AI-enabled": [
+      54
+    ],
+    "various": [
+      57
+    ],
+    "devices.": [
+      59,
+      125
+    ],
+    "Accordingly,": [
+      60
+    ],
+    "new": [
+      62,
+      152,
+      159
+    ],
+    "research": [
+      63,
+      153,
+      188
+    ],
+    "area,": [
+      64
+    ],
+    "called": [
+      65,
+      171
+    ],
+    "learning,": [
+      67,
+      169
+    ],
+    "emerged,": [
+      69
+    ],
+    "which": [
+      70
+    ],
+    "crosses": [
+      71
+    ],
+    "revolutionizes": [
+      73
+    ],
+    "two": [
+      74,
+      142
+    ],
+    "disciplines:": [
+      75
+    ],
+    "communication": [
+      77,
+      166
+    ],
+    "machine": [
+      79
+    ],
+    "learning.": [
+      80
+    ],
+    "A": [
+      81
+    ],
+    "major": [
+      82
+    ],
+    "theme": [
+      83
+    ],
+    "learning": [
+      86,
+      129
+    ],
+    "overcome": [
+      89
+    ],
+    "limited": [
+      91,
+      97
+    ],
+    "computing": [
+      92,
+      111
+    ],
+    "power,": [
+      93
+    ],
+    "as": [
+      94,
+      96
+    ],
+    "well": [
+      95
+    ],
+    "data,": [
+      98
+    ],
+    "each": [
+      100
+    ],
+    "device.": [
+      102
+    ],
+    "accomplished": [
+      105
+    ],
+    "by": [
+      106
+    ],
+    "leveraging": [
+      107
+    ],
+    "platform": [
+      112
+    ],
+    "exploiting": [
+      114
+    ],
+    "massive": [
+      116
+    ],
+    "data": [
+      117,
+      132
+    ],
+    "distributed": [
+      118,
+      131
+    ],
+    "over": [
+      119
+    ],
+    "large": [
+      121
+    ],
+    "number": [
+      122
+    ],
+    "In": [
+      126
+    ],
+    "such": [
+      127
+    ],
+    "systems,": [
+      128
+    ],
+    "from": [
+      130
+    ],
+    "communicating": [
+      134
+    ],
+    "between": [
+      135
+    ],
+    "server": [
+      138
+    ],
+    "devices": [
+      140
+    ],
+    "are": [
+      141,
+      177,
+      190
+    ],
+    "critical": [
+      143
+    ],
+    "coupled": [
+      145
+    ],
+    "aspects,": [
+      146
+    ],
+    "their": [
+      148
+    ],
+    "fusion": [
+      149
+    ],
+    "poses": [
+      150
+    ],
+    "many": [
+      151
+    ],
+    "challenges.": [
+      154
+    ],
+    "article": [
+      156
+    ],
+    "advocates": [
+      157
+    ],
+    "set": [
+      160
+    ],
+    "design": [
+      162,
+      185
+    ],
+    "guidelines": [
+      163
+    ],
+    "for": [
+      164
+    ],
+    "collectively": [
+      170
+    ],
+    "learning-": [
+      172
+    ],
+    "driven": [
+      173
+    ],
+    "communication.": [
+      174
+    ],
+    "Illustrative": [
+      175
+    ],
+    "examples": [
+      176
+    ],
+    "provided": [
+      178
+    ],
+    "demonstrate": [
+      180
+    ],
+    "effectiveness": [
+      182
+    ],
+    "these": [
+      184
+    ],
+    "guidelines.": [
+      186
+    ],
+    "Unique": [
+      187
+    ],
+    "opportunities": [
+      189
+    ],
+    "identified.": [
+      191
+    ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3004277316",
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 54
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 87
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 102
+    },
+    {
+      "year": 2023,
+      "cited_by_count": 133
+    },
+    {
+      "year": 2022,
+      "cited_by_count": 124
+    },
+    {
+      "year": 2021,
+      "cited_by_count": 116
+    },
+    {
+      "year": 2020,
+      "cited_by_count": 78
+    },
+    {
+      "year": 2019,
+      "cited_by_count": 16
+    },
+    {
+      "year": 2018,
+      "cited_by_count": 3
+    }
+  ],
+  "updated_date": "2026-11-16T12:05:36.265796",
+  "created_date": "2020-02-07T00:00:00"
+}

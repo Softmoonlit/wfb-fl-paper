@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1706" height="922" viewBox="0 0 1706 922" lang="zh-CN" xml:lang="zh-CN">
+  <rect width="1706" height="922" fill="#fdfdfd"/>
+  <g fill="none" stroke="#a0a0a0" stroke-width="2.6" stroke-dasharray="16 9.04">
+    <path d="M385.6 212.6H1403.6"/>
+    <path d="M385.6 441H1403.6"/>
+  </g>
+  <path d="M760.6 212.6V634.2M1145.7 441V634.2" fill="none" stroke="#a0a0a0" stroke-width="2.05"/>
+  <path d="M385.7 530.1 539.6 501.5 760.6 212.6 965.6 315.4 1145.7 441 1286.6 501.7 1403.5 520.5" fill="none" stroke="#2c2c2c" stroke-width="4.5" stroke-linejoin="round"/>
+  <g fill="#2c2c2c">
+    <circle cx="760.6" cy="212.6" r="10.9"/>
+    <circle cx="1145.7" cy="441" r="10.8"/>
+  </g>
+  <rect x="760.6" y="634.2" width="385.1" height="107.6" fill="#ced8e7"/>
+  <g fill="none" stroke="#141414" stroke-width="1.9">
+    <rect x="386.4" y="634.2" width="1017.3" height="107.6"/>
+    <path d="M760.6 634.2V741.8M1145.7 634.2V741.8"/>
+  </g>
+  <path d="M385.7 828.4H1386" fill="none" stroke="#101010" stroke-width="2.8"/>
+  <path d="M1382.6 817.6 1404.3 828.4 1382.6 839.2Q1385 828.4 1382.6 817.6Z" fill="#101010"/>
+  <g fill="#0b0b0b" font-family="Noto Sans CJK SC, Noto Sans SC, Source Han Sans SC, PingFang SC, Microsoft YaHei, SimHei, sans-serif" font-size="48" font-weight="500">
+    <text x="96" y="360.5">待发字节数</text>
+    <text x="1458.5" y="225.5">高水位</text>
+    <text x="1458.5" y="453.4">低水位</text>
+    <text x="132" y="703.5" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="400">TUN</text>
+    <text x="242.5" y="704">读入</text>
+    <g text-anchor="middle">
+      <text x="575.8" y="704">允许</text>
+      <text x="952.5" y="704">暂停</text>
+      <text x="1275.7" y="704">允许</text>
+    </g>
+    <text x="1459.5" y="839.6">时间</text>
+  </g>
+</svg>

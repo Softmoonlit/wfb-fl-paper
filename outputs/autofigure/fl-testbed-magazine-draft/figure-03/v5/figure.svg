@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240pt" height="120pt" viewBox="0 0 240 120" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">出站发送队列的双水位反压机制</title>
+  <desc id="desc">上、下两行是同一队列的两种 TUN 读入状态。待发字节升至高水位时由上行切至下行；降至低水位时恢复。两种状态下，队列中已有数据都可在获得发送机会时发出。</desc>
+  <rect width="240" height="120" fill="#fff"/>
+
+  <g id="column-labels" fill="#26343f" font-family="Noto Sans CJK SC, sans-serif" font-size="8.5" text-anchor="middle">
+    <text x="72" y="19">TUN</text>
+    <text x="120" y="19">出站队列</text>
+    <text x="172" y="19">无线发送</text>
+  </g>
+
+  <g id="open-state">
+    <g id="open-read-path" fill="none" stroke="#58636d" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M54 42H90 M86 39l4 3-4 3"/>
+    </g>
+    <g id="open-output" fill="none" stroke="#58636d" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M150 42H194" stroke-dasharray="2.4 2.2"/>
+      <path d="M190 39l4 3-4 3"/>
+    </g>
+    <g id="open-queue">
+      <path d="M94 34H146M94 50H146" fill="none" stroke="#58636d" stroke-width="0.88"/>
+      <g fill="#dce7ee" stroke="#8396a3" stroke-width="0.54">
+        <rect x="98" y="37.5" width="12" height="9"/>
+        <rect x="114" y="37.5" width="12" height="9"/>
+        <rect x="130" y="37.5" width="12" height="9"/>
+      </g>
+    </g>
+    <text x="72" y="61" fill="#26343f" font-family="Noto Sans CJK SC, sans-serif" font-size="8.5" text-anchor="middle">允许读入</text>
+  </g>
+
+  <g id="paused-state">
+    <path id="paused-read-path" d="M54 91H77" fill="none" stroke="#58636d" stroke-width="0.95" stroke-linecap="round"/>
+    <path id="read-stop" d="M77 86v10" fill="none" stroke="#315a74" stroke-width="1.55" stroke-linecap="round"/>
+    <g id="paused-output" fill="none" stroke="#58636d" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M150 91H194" stroke-dasharray="2.4 2.2"/>
+      <path d="M190 88l4 3-4 3"/>
+    </g>
+    <g id="paused-queue">
+      <path d="M94 83H146M94 99H146" fill="none" stroke="#58636d" stroke-width="0.88"/>
+      <g fill="#dce7ee" stroke="#8396a3" stroke-width="0.54">
+        <rect x="98" y="86.5" width="12" height="9"/>
+        <rect x="114" y="86.5" width="12" height="9"/>
+        <rect x="130" y="86.5" width="12" height="9"/>
+      </g>
+    </g>
+    <text x="72" y="110" fill="#315a74" font-family="Noto Sans CJK SC, sans-serif" font-size="8.5" text-anchor="middle">暂停读入</text>
+  </g>
+
+  <g id="state-transitions" fill="none" stroke="#315a74" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round">
+    <path id="high-watermark-transition" d="M17 46V87M14 83l3 4 3-4"/>
+    <path id="low-watermark-transition" d="M223 87V46M220 50l3-4 3 4"/>
+  </g>
+  <g id="transition-labels" fill="#315a74" font-family="Noto Sans CJK SC, sans-serif" font-size="8.5" text-anchor="middle">
+    <text x="36" y="62">升至</text>
+    <text x="36" y="74">高水位</text>
+    <text x="204" y="62">降至</text>
+    <text x="204" y="74">低水位</text>
+  </g>
+</svg>

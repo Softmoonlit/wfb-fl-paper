@@ -1,0 +1,1 @@
+Fig. 5. 3GPP network virtualization architecture supporting implementation of edge computing and learning.

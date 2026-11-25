@@ -1,0 +1,2 @@
+Fig. 3: Comparison of the error performance of the federated learning
+and the baseline centralized schemes.

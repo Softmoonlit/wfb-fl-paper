@@ -1,0 +1,7 @@
+Fig. 2:
+Illustration of the application of federated learning for
+edge computing and caching. Here, the local learners can be edge
+users (self-driving cars in an autonomous vehicle network or users'
+augmented/virtual reality headsets) and the aggregator can be an edge
+computing platform (such as radio base stations or unmanned aerial
+vehicles) in the edge network.

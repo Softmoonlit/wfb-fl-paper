@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "wfb-fl-figure1-v6",
+    "title": "WFB-FL 五层架构与模型交换闭环",
+    "kind": "architecture",
+    "system": {"name": "WFB-FL", "one_liner": "消费级无线硬件上的联邦学习实验平台"},
+    "figure_kind": "whole-system",
+    "column": "double",
+    "width_pt": 504,
+    "max_height_pt": 180,
+    "template": "two-panel",
+    "modifiers": ["control-loop"],
+    "direction": "left-right",
+    "panels": 1,
+    "palette": "blue-outline",
+    "font": "helvetica",
+    "font_cjk": "source-han-sans",
+    "step_markers": "circled-numbers",
+    "language": "zh",
+    "version": 6,
+    "caption_draft": "WFB-FL 五层架构与模型交换闭环。两端共用左侧逻辑分层，TUN 标示上层 IP 数据边界。①服务端通过 UFTP 分发全局模型；②客户端结合本地数据训练；③通过 HTTP PUT/TCP 提交更新；④服务端聚合得到下一轮模型。",
+    "open_questions": [],
+    "notes": "用户已选择保留两区结构的 A 方案。两区主体共用上下边界；TUN 仅作为五层之间的接口线；服务端与客户端之间的浅色通道表示上下行共同经过的无线链路。①③的动作与协议合并并紧贴箭头，②④进入对应处理节点。蓝色下行和橙色上行为已确认语义。"
+  },
+  "containers": [
+    {"id": "server", "label": "服务端", "kind": "solid", "role": "existing", "title_position": "top-center"},
+    {"id": "clients", "label": "客户端 1…N", "kind": "solid", "role": "existing", "title_position": "top-center", "multiplicity": "1…N", "notes": "前景框与两道间隔 3 pt 的浅色后轮廓组成叠层；叠层整体外包络 y=30–171，与服务端和无线链路区域等高；标题相对前景框居中"}
+  ],
+  "nodes": [
+    {"id": "algorithm", "label": "联邦学习算法层", "kind": "module", "role": "existing"},
+    {"id": "runtime", "label": "联邦学习运行层\n发布/等待 · 提交/收齐", "kind": "module", "role": "novel"},
+    {"id": "transport", "label": "传输适配层\nUFTP · HTTP PUT/TCP", "kind": "module", "role": "novel"},
+    {"id": "link", "label": "链路控制层\nFEC · 发送权 · 队列", "kind": "module", "role": "novel"},
+    {"id": "radio", "label": "无线收发层\n帧注入 · monitor 接收", "kind": "module", "role": "existing"},
+    {"id": "global-model", "label": "全局模型", "kind": "store", "parent": "server", "role": "existing"},
+    {"id": "aggregation", "label": "全局聚合", "kind": "compute", "parent": "server", "role": "existing", "emphasis": "accent"},
+    {"id": "local-model", "label": "全局模型", "kind": "store", "parent": "clients", "role": "existing"},
+    {"id": "local-data", "label": "本地数据", "kind": "store", "parent": "clients", "role": "existing"},
+    {"id": "training", "label": "本地训练", "kind": "compute", "parent": "clients", "role": "existing", "emphasis": "accent"},
+    {"id": "update", "label": "模型更新", "kind": "store", "parent": "clients", "role": "existing"}
+  ],
+  "edges": [
+    {"id": "downlink", "from": "global-model", "to": "local-model", "kind": "data", "weight": "main", "label": "发布全局模型（UFTP）", "from_side": "right", "to_side": "left", "step": 1},
+    {"id": "model-input", "from": "local-model", "to": "training", "kind": "data", "from_side": "right", "to_side": "left"},
+    {"id": "data-input", "from": "local-data", "to": "training", "kind": "data", "from_side": "top", "to_side": "bottom"},
+    {"id": "training-output", "from": "training", "to": "update", "kind": "data", "from_side": "right", "to_side": "left"},
+    {"id": "uplink", "from": "update", "to": "aggregation", "kind": "data", "weight": "main", "label": "提交模型更新（HTTP PUT/TCP）", "from_side": "bottom", "to_side": "right", "step": 3, "route": "orthogonal"},
+    {"id": "next-round", "from": "aggregation", "to": "global-model", "kind": "feedback", "label": "进入下一轮", "from_side": "top", "to_side": "bottom"}
+  ],
+  "steps": [
+    {"n": 1, "attached_to": "downlink", "text": "发布全局模型"},
+    {"n": 2, "attached_to": "training", "text": "本地训练"},
+    {"n": 3, "attached_to": "uplink", "text": "提交模型更新"},
+    {"n": 4, "attached_to": "aggregation", "text": "全局聚合"}
+  ],
+  "annotations": [
+    {"id": "profile-heading", "text": "五层逻辑结构", "kind": "label"},
+    {"id": "profile-shared", "text": "服务端与客户端共用", "kind": "label"},
+    {"id": "workflow-heading", "text": "模型交换与训练闭环", "kind": "label"},
+    {"id": "tun-boundary", "text": "TUN 虚拟网络接口（上层 IP 数据边界）", "kind": "label", "notes": "绘制为两层之间的水平接口线，不是节点或架构层"},
+    {"id": "wireless-region", "text": "无线链路", "kind": "label", "notes": "贯穿流程主体高度的浅色竖向通道，上下行箭头均穿过该区域"}
+  ],
+  "legend": {"mode": "none", "notes": "每条有色箭头均直接标注数据对象与协议，不需要依靠颜色解码。"},
+  "notes": "参考 nsdi24-029_fig7 的训练节点与参数服务关系、nsdi24-106_fig2 的端点和无线链路标注、nsdi23-068_fig1 的双向平行交换；另参考 asplos26-080_fig5 与 osdi23-008_fig2 的紧凑闭环。左右主体按整体外包络严格等高，不增加子图外框或 (a)/(b) 编号；客户端通过两道浅色后轮廓与 1…N 共同表达，轮廓不超出共同上下边界。库内无无线联邦学习的直接匹配，未复用其科学模块。"
+}

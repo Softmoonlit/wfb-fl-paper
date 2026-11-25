@@ -1,0 +1,43 @@
+
+============================================================
+Paper Method 到 SVG 图标替换流程 (Label 模式增强版 + Box合并)
+============================================================
+Provider: openai_response
+输出目录: /home/kilome/projects/wfb-ng-fl/outputs/autofigure/fl-testbed-magazine-draft/figure-03/v3/work/run-001
+输入模式: imported_figure
+导入图片: /tmp/tmpsxdognkq/generated.png
+SVG模型: gpt-6.2-sol
+SAM提示词: icon
+最低置信度: 0.5
+SAM后端: roboflow
+执行到步骤: 5
+占位符模式: label
+优化迭代次数: 0
+Box合并阈值: 0.9
+4K等比例放大: 关闭
+============================================================
+============================================================
+步骤一：跳过生图，使用已有的第一阶段图片
+============================================================
+输入图片: /tmp/tmpsxdognkq/generated.png
+4K等比例放大: 关闭
+图片已保存: /home/kilome/projects/wfb-ng-fl/outputs/autofigure/fl-testbed-magazine-draft/figure-03/v3/work/run-001/figure.png
+
+============================================================
+步骤二：SAM3 分割 + 灰色填充+黑色边框+序号标记
+============================================================
+原图尺寸: 1706 x 922
+使用的 prompts: ['icon']
+SAM3 Roboflow API 模式: format=polygon
+
+  正在检测: 'icon'
+RuntimeError: SAM3 Roboflow 请求失败：SAM3 Roboflow API 错误: 403 - <!DOCTYPE html>
+<!--[if lt IE 7]> <html class="no-js ie6 oldie" lang="en-US"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js ie7 oldie" lang="en-US"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en-US"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en-US"> <!--<![endif]-->
+<head>
+<title>Attention Required! | Cloudflare</title>
+<meta charset="UTF-8" />
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" 

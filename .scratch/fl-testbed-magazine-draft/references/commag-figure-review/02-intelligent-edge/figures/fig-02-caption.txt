@@ -1,0 +1,7 @@
+Fig. 2. (a) Federated learning using wirelessly distributed data. (b) Performance comparison between AirComp and 
+OFDMA in test accuracy (left) and communication latency (right). The implementation details are specified as follows. 
+For AirComp, model parameters are analog-modulated and each sub-band is dedicated for single-parameter transmis-
+sion; truncated-channel inversion (power control) under the transmit-power constraint is used to tackle the channel fad-
+ing. For OFDMA, model parameters are first quantized into a bit sequence (16-bit per parameter). Then adaptive 
+MQAM modulation is adopted to adapt the data rate to the channel condition such that the spectrum efficiency is max-
+imized while the target bit-error-rate of 10-3 is maintained.

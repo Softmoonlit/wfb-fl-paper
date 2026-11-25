@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240pt" height="189pt" viewBox="0 0 240 189" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">出站发送队列的双水位反压机制</title>
+  <desc id="desc">上部放大停读时的队列，只有从 TUN 读入新数据的入口被截断，已入队的数据仍可在获得发送机会时发出。下部用未标定的时间和字节数示意高水位触发停读、低水位触发恢复。</desc>
+  <rect width="240" height="189" fill="#fff"/>
+
+  <g id="queue-detail">
+    <rect x="39" y="17" width="145" height="53" rx="3" fill="#f7f9fa"/>
+    <path d="M39 43V20q0-3 3-3h139q3 0 3 3v23M184 54v13q0 3-3 3H42q-3 0-3-3V54" fill="none" stroke="#c4ced4" stroke-width="0.72"/>
+    <g font-family="Noto Sans CJK SC, sans-serif" font-size="8" text-anchor="middle" fill="#25343e">
+      <text x="111.5" y="13">链路控制层</text>
+      <text x="20" y="37">TUN</text>
+      <text x="67" y="37" fill="#8a491f">暂停读入</text>
+      <text x="124" y="37">出站队列</text>
+      <text x="213" y="37">无线发送</text>
+    </g>
+
+    <path id="input-path" d="M17 49H66" fill="none" stroke="#376581" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M50 46l4 3-4 3z" fill="#376581"/>
+    <rect x="62" y="42" width="10" height="14" rx="2" fill="#f7e6d9"/>
+    <path id="input-stop" d="M67 43.8v10.4" fill="none" stroke="#9b552a" stroke-width="2" stroke-linecap="round"/>
+
+    <g id="queue-cutaway">
+      <path d="M89 42.5H163.5l3.5 3.5v11.6H89Z" fill="#e4edf2" stroke="#94abb8" stroke-width="0.65"/>
+      <path d="M89 42.5H163.5l3.5 3.5H93Z" fill="#f7fafc" stroke="#94abb8" stroke-width="0.65"/>
+      <path d="M89 57.6H167" fill="none" stroke="#607c8d" stroke-width="0.85"/>
+      <g fill="#b9d2e0" stroke="#7394a9" stroke-width="0.55">
+        <rect x="97" y="47.4" width="16" height="8.4" rx="1"/>
+        <rect x="118.5" y="47.4" width="16" height="8.4" rx="1"/>
+        <rect x="140" y="47.4" width="16" height="8.4" rx="1"/>
+      </g>
+      <path d="M101 48.9v5.4m21.5-5.4v5.4m21.5-5.4v5.4" fill="none" stroke="#7394a9" stroke-width="0.62"/>
+    </g>
+
+    <path id="output-opportunity" d="M167 49H225" fill="none" stroke="#376581" stroke-width="1.15" stroke-dasharray="3.2 2.25" stroke-linecap="round"/>
+    <path d="M221.8 46l4.2 3-4.2 3z" fill="#376581"/>
+  </g>
+
+  <g id="timing">
+    <rect x="54" y="92" width="152" height="31" fill="#f2f5f7"/>
+    <g fill="none" stroke="#697680" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M54 144V81.5 M52 84.5l2-3 2 3"/>
+      <path d="M54 179H205.5 M202.5 177l3 2-3 2"/>
+    </g>
+    <g fill="none" stroke="#8e9ba4" stroke-width="0.65" stroke-dasharray="3 2">
+      <path id="high-watermark" d="M54 92H206"/>
+      <path id="low-watermark" d="M54 123H206"/>
+    </g>
+    <g id="transition-guides" stroke="#b18c73" stroke-width="0.65" fill="none">
+      <path id="pause-guide" d="M111 92V155"/>
+      <path id="resume-guide" d="M171 123V155"/>
+    </g>
+    <path id="pending-bytes" d="M54 136l20-5 19-20 18-19 18 7 20 9 22 15 19 7 16 3" fill="none" stroke="#376581" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#9b552a" stroke="#fff" stroke-width="0.55">
+      <circle id="pause-trigger" cx="111" cy="92" r="2.45"/>
+      <circle id="resume-trigger" cx="171" cy="123" r="2.45"/>
+    </g>
+    <g id="read-state">
+      <rect x="54" y="155" width="152" height="15" fill="#f2f5f7"/>
+      <rect id="paused-interval" x="111" y="155" width="60" height="15" fill="#f7e6d9"/>
+    </g>
+    <g id="timing-labels" font-family="Noto Sans CJK SC, sans-serif" font-size="8" fill="#25343e">
+      <g text-anchor="end">
+        <text x="46" y="112">待发字节数</text>
+        <text x="46" y="165.5">TUN 读入</text>
+      </g>
+      <text x="210" y="94.8">高水位</text>
+      <text x="210" y="125.8">低水位</text>
+      <text x="210" y="181.8">时间</text>
+      <g text-anchor="middle">
+        <text x="82.5" y="165.5">允许</text>
+        <text x="141" y="165.5" fill="#8a491f">暂停</text>
+        <text x="188.5" y="165.5">允许</text>
+      </g>
+    </g>
+  </g>
+</svg>

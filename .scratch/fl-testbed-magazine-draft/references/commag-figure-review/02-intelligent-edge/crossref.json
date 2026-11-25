@@ -1,0 +1,339 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          14
+        ]
+      ],
+      "date-time": "2026-11-14T20:36:09Z",
+      "timestamp": 1794688569403,
+      "version": "4.9.1"
+    },
+    "reference-count": 15,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2020-01-01T00:00:00Z",
+          "timestamp": 1577836800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2020-01-01T00:00:00Z",
+          "timestamp": 1577836800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2020-01-01T00:00:00Z",
+          "timestamp": 1577836800000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "IEEE Commun. Mag."
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2020,
+          1
+        ]
+      ]
+    },
+    "DOI": "10.1109/mcom.001.1900103",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2020,
+          1,
+          27
+        ]
+      ],
+      "date-time": "2020-01-27T15:50:06Z",
+      "timestamp": 1580140206000
+    },
+    "page": "19-25",
+    "source": "Crossref",
+    "is-referenced-by-count": 549,
+    "title": [
+      "Toward an Intelligent Edge: Wireless Communication Meets Machine Learning"
+    ],
+    "prefix": "10.1109",
+    "volume": "58",
+    "author": [
+      {
+        "given": "Guangxu",
+        "family": "Zhu",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Dongzhu",
+        "family": "Liu",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yuqing",
+        "family": "Du",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Changsheng",
+        "family": "You",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jun",
+        "family": "Zhang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kaibin",
+        "family": "Huang",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ISIT.2019.8849334"
+      },
+      {
+        "key": "ref11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2200/S00429ED1V01Y201207AIM018"
+      },
+      {
+        "key": "ref12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/SPAWC.2019.8815498"
+      },
+      {
+        "key": "ref13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/LWC.2018.2876344"
+      },
+      {
+        "key": "ref14",
+        "article-title": "Deep Gradient Compression: Reducing the Communication Bandwidth for Distributed Training",
+        "author": "lin",
+        "year": "2018",
+        "journal-title": "Proc ICLR"
+      },
+      {
+        "key": "ref15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TIT.2015.2407368"
+      },
+      {
+        "key": "ref4",
+        "year": "2019",
+        "journal-title": "Unified Architecture for Machine Learning in 5G and Future Networks"
+      },
+      {
+        "key": "ref3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/INFOCOM.2018.8486403"
+      },
+      {
+        "key": "ref6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/MNET.2018.1700268"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3173162.3173191"
+      },
+      {
+        "key": "ref8",
+        "first-page": "6089",
+        "article-title": "MIMO Over-the-Air Computation for High-Mobility Multi-Modal Sensing",
+        "volume": "6",
+        "author": "zhu",
+        "year": "2018",
+        "journal-title": "IEEE IoT J"
+      },
+      {
+        "key": "ref7",
+        "article-title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+        "author": "mcmahan",
+        "year": "2017",
+        "journal-title": "Proc AISTATS"
+      },
+      {
+        "key": "ref2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/MNET.2018.1700202"
+      },
+      {
+        "key": "ref1",
+        "author": "poggi",
+        "year": "2017",
+        "journal-title": "3 Key Internet of Things Trends to Keep Your Eye on in 2017"
+      },
+      {
+        "key": "ref9",
+        "article-title": "Broadband Analog Aggregation For Low-Latency Federated Edge Learning",
+        "author": "zhu",
+        "year": "2019",
+        "journal-title": "IEEE Trans Wireless Commun"
+      }
+    ],
+    "container-title": [
+      "IEEE Communications Magazine"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx7/35/8970148/08970161.pdf?arnumber=8970161",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          4,
+          27
+        ]
+      ],
+      "date-time": "2022-04-27T10:29:05Z",
+      "timestamp": 1651055345000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://ieeexplore.ieee.org/document/8970161/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          1
+        ]
+      ]
+    },
+    "references-count": 15,
+    "journal-issue": {
+      "issue": "1"
+    },
+    "URL": "https://doi.org/10.1109/mcom.001.1900103",
+    "relation": {},
+    "ISSN": [
+      "0163-6804",
+      "1558-1896"
+    ],
+    "issn-type": [
+      {
+        "value": "0163-6804",
+        "type": "print"
+      },
+      {
+        "value": "1558-1896",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          1
+        ]
+      ]
+    }
+  }
+}

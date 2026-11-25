@@ -1,0 +1,308 @@
+{
+  "status": "ok",
+  "message-type": "work",
+  "message-version": "1.0.0",
+  "message": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          6
+        ]
+      ],
+      "date-time": "2026-11-06T17:59:36Z",
+      "timestamp": 1793987976610,
+      "version": "4.8.0"
+    },
+    "reference-count": 15,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "6",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2020-06-01T00:00:00Z",
+          "timestamp": 1590969600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2020-06-01T00:00:00Z",
+          "timestamp": 1590969600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-029"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2020,
+              6,
+              1
+            ]
+          ],
+          "date-time": "2020-06-01T00:00:00Z",
+          "timestamp": 1590969600000
+        },
+        "content-version": "stm-asf",
+        "delay-in-days": 0,
+        "URL": "https://doi.org/10.15223/policy-037"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "IEEE Commun. Mag."
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2020,
+          6
+        ]
+      ]
+    },
+    "DOI": "10.1109/mcom.001.1900461",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2020,
+          7,
+          15
+        ]
+      ],
+      "date-time": "2020-07-15T16:54:02Z",
+      "timestamp": 1594832042000
+    },
+    "page": "46-51",
+    "source": "Crossref",
+    "is-referenced-by-count": 744,
+    "title": [
+      "Federated Learning for Wireless Communications: Motivation, Opportunities, and Challenges"
+    ],
+    "prefix": "10.1109",
+    "volume": "58",
+    "author": [
+      {
+        "given": "Solmaz",
+        "family": "Niknam",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Harpreet S.",
+        "family": "Dhillon",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Jeffrey H.",
+        "family": "Reed",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/INFOCOM.2019.8737416"
+      },
+      {
+        "key": "ref11",
+        "article-title": "Differentially Private Federated Learning: A Client Level Perspective",
+        "author": "geyer",
+        "year": "0",
+        "journal-title": "ICLR Conf"
+      },
+      {
+        "key": "ref12",
+        "first-page": "267",
+        "article-title": "The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks",
+        "author": "carlini",
+        "year": "0",
+        "journal-title": "Usenix Security Symp"
+      },
+      {
+        "key": "ref13",
+        "first-page": "634",
+        "article-title": "Analyzing Federated Learning Through an Adversarial Lens",
+        "volume": "97",
+        "author": "bhagoji",
+        "year": "0",
+        "journal-title": "Int'l Conf Machine Learning"
+      },
+      {
+        "key": "ref14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/SP.2019.00029"
+      },
+      {
+        "key": "ref15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/JSAC.2019.2904348"
+      },
+      {
+        "key": "ref4",
+        "year": "2019",
+        "journal-title": "Cisco Visual Networking Index Global Mobile Data Traffic Forecast Ipdate 2017&#x2013;2022"
+      },
+      {
+        "key": "ref3",
+        "year": "2018",
+        "journal-title": "Study of Enablers for Network Automation for 5G (Release 16)"
+      },
+      {
+        "key": "ref6",
+        "first-page": "1273",
+        "article-title": "Communication-Efficient Learning of Deep Networks from Decentralized Data",
+        "author": "mcmahan",
+        "year": "0",
+        "journal-title": "Proc Int'l Conf AI and Statistics"
+      },
+      {
+        "key": "ref5",
+        "article-title": "Towards Federated Learning at Scale: System Design",
+        "author": "bonawitz",
+        "year": "2019",
+        "journal-title": "SysML"
+      },
+      {
+        "key": "ref8",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3298981"
+      },
+      {
+        "key": "ref7",
+        "article-title": "Practical Secure Aggregation for Federated Learning on User-Held Data",
+        "author": "bonawitz",
+        "year": "0",
+        "journal-title": "Private Multi-Party Machine Learning NIPS"
+      },
+      {
+        "key": "ref2",
+        "year": "2018",
+        "journal-title": "Evolution to an Artificial Intelligence-Enabled Network"
+      },
+      {
+        "key": "ref1",
+        "year": "2017",
+        "journal-title": "Improved operator experience through experiential networked intelligence (ENI)"
+      },
+      {
+        "key": "ref9",
+        "year": "2018",
+        "journal-title": "System Architecture for the 5G system (Release 16)"
+      }
+    ],
+    "container-title": [
+      "IEEE Communications Magazine"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx7/35/9141177/09141214.pdf?arnumber=9141214",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          4,
+          27
+        ]
+      ],
+      "date-time": "2022-04-27T10:28:49Z",
+      "timestamp": 1651055329000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://ieeexplore.ieee.org/document/9141214/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          6
+        ]
+      ]
+    },
+    "references-count": 15,
+    "journal-issue": {
+      "issue": "6"
+    },
+    "URL": "https://doi.org/10.1109/mcom.001.1900461",
+    "relation": {},
+    "ISSN": [
+      "0163-6804",
+      "1558-1896"
+    ],
+    "issn-type": [
+      {
+        "value": "0163-6804",
+        "type": "print"
+      },
+      {
+        "value": "1558-1896",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          6
+        ]
+      ]
+    }
+  }
+}

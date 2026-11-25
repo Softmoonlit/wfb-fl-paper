@@ -1,0 +1,6 @@
+Fig. 4.
+Considered caching strategies: (i) Pro-Cache—non-collaborative caching with processing, (ii) Co-Cache—collaborative caching without processing,
+(iii) Pro-CoCache—collaborative caching with processing and (iv) CoPro-CoCache—collaborative caching with collaborative processing (proposed); Video
+duration is set to 10 min, and each video has four variants with relative bit rates of 0.82, 0.67, 0.55 and 0.45 of the original video bit rate (2 Mbps);
+(a) Backhaul trafﬁc load versus Processing Capacity (Mbps) with Cache Capacity = 30% library size, (b) Backhaul trafﬁc load versus Cache Capacity, (c)
+Processing resource utilization versus Arrival Rate (request/BS/min) and Cache Capacity, in (b, c) we set Processing Capacity = 40 Mbps.

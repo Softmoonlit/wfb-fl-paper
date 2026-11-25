@@ -1,0 +1,4 @@
+Fig. 1: An illustration of the concept of federated learning. While
+individually training of each local learner over its limited dataset
+leads to partial models, by collaborative training, a comprehensive
+model can be achieved.

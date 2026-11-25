@@ -1,0 +1,97 @@
+{
+ "svg": "outputs/autofigure/fl-testbed-magazine-draft/figure-02/v3/fig.svg",
+ "spec": "outputs/autofigure/fl-testbed-magazine-draft/figure-02/v3/spec.json",
+ "width": 240.0,
+ "height": 112.0,
+ "errors": 0,
+ "warnings": 6,
+ "findings": [
+  {
+   "severity": "warn",
+   "code": "align.gaps",
+   "message": "uneven gaps [36.3, 49.3, 36.3] pt between n:grant-source-c1-first, n:grant-source-c2, n:grant-source-cn, n:grant-source-c1-next",
+   "elements": [
+    "n:grant-source-c1-first",
+    "n:grant-source-c2",
+    "n:grant-source-cn",
+    "n:grant-source-c1-next"
+   ],
+   "bbox": null
+  },
+  {
+   "severity": "warn",
+   "code": "edge.tail-near-line",
+   "message": "tail of e:grant-c1-first is 1.5 pt from l:server; start the edge on its box, clear of rules and other edges",
+   "elements": [
+    "e:grant-c1-first",
+    "l:server"
+   ],
+   "bbox": [
+    56,
+    16.5,
+    60,
+    20.5
+   ]
+  },
+  {
+   "severity": "warn",
+   "code": "edge.tail-near-line",
+   "message": "tail of e:grant-c2 is 1.7 pt from l:server; start the edge on its box, clear of rules and other edges",
+   "elements": [
+    "e:grant-c2",
+    "l:server"
+   ],
+   "bbox": [
+    95,
+    16.5,
+    99,
+    20.5
+   ]
+  },
+  {
+   "severity": "warn",
+   "code": "edge.tail-near-line",
+   "message": "tail of e:grant-cn is 1.6 pt from l:server; start the edge on its box, clear of rules and other edges",
+   "elements": [
+    "e:grant-cn",
+    "l:server"
+   ],
+   "bbox": [
+    147,
+    16.5,
+    151,
+    20.5
+   ]
+  },
+  {
+   "severity": "warn",
+   "code": "edge.tail-near-line",
+   "message": "tail of e:grant-c1-next is 1.7 pt from l:server; start the edge on its box, clear of rules and other edges",
+   "elements": [
+    "e:grant-c1-next",
+    "l:server"
+   ],
+   "bbox": [
+    186,
+    16.5,
+    190,
+    20.5
+   ]
+  },
+  {
+   "severity": "warn",
+   "code": "overlap.text-line",
+   "message": "line e:retained-data runs through \"未发完数据保留\"",
+   "elements": [
+    "e:retained-data",
+    "a:retained-label"
+   ],
+   "bbox": [
+    101,
+    34.94999954223633,
+    143,
+    40.94999954223633
+   ]
+  }
+ ]
+}

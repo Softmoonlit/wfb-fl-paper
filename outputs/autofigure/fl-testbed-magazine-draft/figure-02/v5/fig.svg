@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="240pt" height="134pt" viewBox="0 0 240 134" role="img" aria-labelledby="figure-title figure-description" font-family="'TeX Gyre Heros', 'Source Han Sans CN', 'Noto Sans CJK SC', sans-serif" font-size="7" fill="#26343f">
+  <title id="figure-title">发送权轮转、窗口切换与跨窗口续传</title>
+  <desc id="figure-description">服务端先后授予 C1、C2、CN 和 C1 等宽的发送窗口。相邻窗口之间有切换间隔，C1 在再次获得许可后继续发送。</desc>
+  <defs>
+    <marker id="grant-head" markerWidth="3.4" markerHeight="3.2" refX="3.4" refY="1.6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L3.4 1.6 L0 3.2 Z" fill="#38596f"/>
+    </marker>
+    <marker id="time-head" markerWidth="4" markerHeight="3.6" refX="4" refY="1.8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L4 1.8 L0 3.6 Z" fill="#59636d"/>
+    </marker>
+  </defs>
+  <rect width="240" height="134" fill="#fff"/>
+
+  <g id="l:server" data-kind="lifeline" data-bbox="4,11,230,16">
+    <text x="42" y="21.66" text-anchor="end">服务端</text>
+    <path d="M50 19 H140 M151 19 H234" stroke="#c0c9d1" stroke-width="0.6"/>
+  </g>
+  <g id="l:client-c1" data-kind="lifeline" data-bbox="4,35,230,16">
+    <text x="42" y="45.66" text-anchor="end">客户端 C1</text>
+    <path d="M50 43 H54 M86 43 H95.5 M98.5 43 H140 M152.5 43 H194 M226 43 H234" stroke="#c0c9d1" stroke-width="0.6"/>
+  </g>
+  <g id="l:client-c2" data-kind="lifeline" data-bbox="4,58,230,16">
+    <text x="42" y="68.66" text-anchor="end">客户端 C2</text>
+    <path d="M50 66 H97 M129 66 H140 M152.5 66 H234" stroke="#c0c9d1" stroke-width="0.6"/>
+  </g>
+  <g id="l:client-cn" data-kind="lifeline" data-bbox="4,87,230,16">
+    <text x="42" y="97.66" text-anchor="end">客户端 CN</text>
+    <path d="M50 95 H140 M183 95 H234" stroke="#c0c9d1" stroke-width="0.6"/>
+  </g>
+  <g id="a:omitted-clients" data-kind="annotation" fill="#7b8790">
+    <circle cx="39" cy="77.5" r="0.68"/>
+    <circle cx="39" cy="80.5" r="0.68"/>
+    <circle cx="39" cy="83.5" r="0.68"/>
+  </g>
+
+  <g id="n:grant-source-c1-first" data-kind="port" data-parent="server" data-bbox="53,18,2,2">
+    <circle cx="54" cy="19" r="0.95" fill="#38596f"/>
+  </g>
+  <g id="n:grant-source-c2" data-kind="port" data-parent="server" data-bbox="96,18,2,2">
+    <circle cx="97" cy="19" r="0.95" fill="#38596f"/>
+  </g>
+  <g id="n:grant-source-cn" data-kind="port" data-parent="server" data-bbox="150,18,2,2">
+    <circle cx="151" cy="19" r="0.95" fill="#38596f"/>
+  </g>
+  <g id="n:grant-source-c1-next" data-kind="port" data-parent="server" data-bbox="193,18,2,2">
+    <circle cx="194" cy="19" r="0.95" fill="#38596f"/>
+  </g>
+  <g stroke="#38596f" stroke-width="0.72" fill="none">
+    <g id="e:grant-c1-first" data-kind="control" data-from="grant-source-c1-first" data-to="window-c1-first" data-head="filled">
+      <path d="M54 19 V34.4" marker-end="url(#grant-head)"/>
+    </g>
+    <g id="e:grant-c2" data-kind="control" data-from="grant-source-c2" data-to="window-c2" data-head="filled">
+      <path d="M97 19 V57.4" marker-end="url(#grant-head)"/>
+    </g>
+    <g id="e:grant-cn" data-kind="control" data-from="grant-source-cn" data-to="window-cn" data-head="filled">
+      <path d="M151 19 V86.4" marker-end="url(#grant-head)"/>
+    </g>
+    <g id="e:grant-c1-next" data-kind="control" data-from="grant-source-c1-next" data-to="window-c1-next" data-head="filled">
+      <path d="M194 19 V34.4" marker-end="url(#grant-head)"/>
+    </g>
+  </g>
+  <text x="54" y="12" fill="#38596f">发送许可</text>
+
+  <g fill="#dcebf5" stroke="#527b99" stroke-width="0.65">
+    <g id="n:window-c1-first" data-kind="slot" data-parent="client-c1" data-bbox="54,35,32,16">
+      <rect x="54" y="35" width="32" height="16"/>
+      <text x="70" y="45.66" text-anchor="middle" stroke="none" fill="#26343f">发送</text>
+    </g>
+    <g id="n:window-c2" data-kind="slot" data-parent="client-c2" data-bbox="97,58,32,16">
+      <rect x="97" y="58" width="32" height="16"/>
+      <text x="113" y="68.66" text-anchor="middle" stroke="none" fill="#26343f">发送</text>
+    </g>
+    <g id="n:window-cn" data-kind="slot" data-parent="client-cn" data-bbox="151,87,32,16">
+      <rect x="151" y="87" width="32" height="16"/>
+      <text x="167" y="97.66" text-anchor="middle" stroke="none" fill="#26343f">发送</text>
+    </g>
+    <g id="n:window-c1-next" data-kind="slot" data-parent="client-c1" data-bbox="194,35,32,16">
+      <rect x="194" y="35" width="32" height="16"/>
+      <text x="210" y="45.66" text-anchor="middle" stroke="none" fill="#26343f">续传</text>
+    </g>
+  </g>
+
+  <g id="a:time-axis" data-kind="annotation">
+    <path d="M50 108 H140 M151 108 H234" stroke="#59636d" stroke-width="0.7" fill="none" marker-end="url(#time-head)"/>
+    <text x="234" y="119.4" text-anchor="end">时间</text>
+  </g>
+  <g id="a:omitted-turns" data-kind="annotation">
+    <path d="M140.5 110.8 L144.4 105.2 M146.6 110.8 L150.5 105.2" stroke="#59636d" stroke-width="0.7"/>
+  </g>
+  <g id="a:switch-gap" data-kind="annotation">
+    <path d="M86 51 V111.5 M97 74 V111.5 M129 74 V111.5 M140 108 V111.5 M183 103 V111.5 M194 51 V111.5" fill="none" stroke="#7f8d98" stroke-width="0.55" stroke-dasharray="1.8 1.4"/>
+    <path d="M86 111.5 V115.5 H97 V111.5 M129 111.5 V115.5 H140 V111.5 M183 111.5 V115.5 H194 V111.5" fill="none" stroke="#59636d" stroke-width="0.7"/>
+    <text x="91.5" y="126" text-anchor="middle">窗口切换间隔</text>
+  </g>
+</svg>

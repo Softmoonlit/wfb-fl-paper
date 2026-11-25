@@ -1,0 +1,5 @@
+Fig. 3 (a) A communication system with learning-driven RRM. (b) Illustration of the issue of data-label mismatch 
+which is equivalent to that transmitted and received samples lie at different sides of the decision boundary 
+(misalignment). (c) Classification performance for importance-aware retransmission and two baselines. The MRC 
+combining technique is applied to coherently combine all the retransmission observations for maximizing the receive 
+SNR. The retransmission stops when the receive SNR meets a predefined threshold. The average receive SNR is 10 dB.

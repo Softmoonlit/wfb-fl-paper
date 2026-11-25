@@ -1,0 +1,6 @@
+Fig. 4 (a) Principle of Grassmann analog encoding. (b) An edge-learning system based on FAT. (c) The channel-training 
+overhead versus normalized Doppler shift for the target classification error rate of 10-3. (d)  Effect of Doppler shift. The 
+implementation details are specified as follows. Like FAT, analog MIMO transmits data samples directly by linear-
+analog modulation but without GAE, thus requiring channel training. On the other hand, digital MIMO quantizes data 
+samples into 8-bit per coefficient and modulates each symbol using QPSK before MIMO transmission. All considered 
+schemes have no error control coding.

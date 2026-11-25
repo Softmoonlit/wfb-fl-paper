@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240pt" height="122pt" viewBox="0 0 240 122" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">出站发送队列的双水位反压机制</title>
+  <desc id="desc">待发字节数上升至高水位时暂停 TUN 读入，回落至低水位时恢复读入。时间和字节数未标定。</desc>
+  <rect width="240" height="122" fill="#fff"/>
+
+  <g id="axes" fill="none" stroke="#59636d" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M55 77V11 M53 14l2-3 2 3"/>
+    <path d="M55 113H205.5 M202.5 111l3 2-3 2"/>
+  </g>
+  <g id="watermarks" fill="none" stroke="#89939b" stroke-width="0.62" stroke-dasharray="3 2">
+    <path id="high-watermark" d="M55 23H206"/>
+    <path id="low-watermark" d="M55 55H206"/>
+  </g>
+  <g id="transition-guides" fill="none" stroke="#a5afb7" stroke-width="0.68">
+    <path id="pause-guide" d="M111 23V87"/>
+    <path id="resume-guide" d="M169 55V87"/>
+  </g>
+  <g id="backlog" fill="#26343f">
+    <polyline id="backlog-trace" points="55,69 78,65 111,23 142,37 169,55 190,64 206,67" fill="none" stroke="#26343f" stroke-width="1.26" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle id="pause-trigger" cx="111" cy="23" r="1.9"/>
+    <circle id="resume-trigger" cx="169" cy="55" r="1.9"/>
+  </g>
+
+  <g id="tun-read-state">
+    <rect id="paused-interval" x="111" y="87" width="58" height="16" fill="#dcebf5"/>
+    <g fill="none" stroke="#59636d" stroke-width="0.72">
+      <rect x="55" y="87" width="151" height="16"/>
+      <path d="M111 87V103 M169 87V103"/>
+    </g>
+  </g>
+
+  <g id="labels" font-family="Noto Sans CJK SC, sans-serif" font-size="8" fill="#26343f">
+    <g text-anchor="end">
+      <text x="47" y="43.7">待发字节数</text>
+      <text x="47" y="97.8">TUN 读入</text>
+    </g>
+    <text x="210" y="25.8">高水位</text>
+    <text x="210" y="57.8">低水位</text>
+    <text x="210" y="115.8">时间</text>
+    <g text-anchor="middle">
+      <text x="83" y="97.8">允许</text>
+      <text x="140" y="97.8">暂停</text>
+      <text x="187.5" y="97.8">允许</text>
+    </g>
+  </g>
+</svg>

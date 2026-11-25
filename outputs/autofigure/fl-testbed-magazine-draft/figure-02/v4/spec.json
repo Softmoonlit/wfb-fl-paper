@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "id": "wfb-fl-figure2-v4",
+    "title": "发送权轮转、窗口切换与跨窗口续传",
+    "kind": "mechanism",
+    "system": {
+      "name": "WFB-FL",
+      "one_liner": "共享无线链路上的限时发送许可轮转"
+    },
+    "figure_kind": "mechanism",
+    "column": "single",
+    "width_pt": 240,
+    "max_height_pt": 122,
+    "template": "mechanism",
+    "direction": "left-right",
+    "panels": 1,
+    "palette": "blue-outline",
+    "font": "helvetica",
+    "font_cjk": "source-han-sans",
+    "step_markers": "none",
+    "language": "zh",
+    "version": 4,
+    "mechanism": {
+      "group": "anatomy",
+      "groups": [],
+      "worked_example": false,
+      "base": "timeline",
+      "arrangement": "stacked-timeline",
+      "frame_template": "aligned",
+      "delta_marking": "none",
+      "zoom_callout": false,
+      "notes": "底部横轴表示时间，左侧纵轴是参与者分类轴并定义可见时间起点；服务端与客户端均有独立时序行。"
+    },
+    "caption_draft": "发送权轮转、窗口切换与跨窗口续传。",
+    "open_questions": [],
+    "notes": "时间轴不带数值刻度；等宽图块仅表达相同时长。第一个发送块从纵轴开始；除断轴外，发送窗口与切换带连续相接。C1、C2、CN 表示链路层活跃队列中的轮转次序，不表示作业级 FL 参与集合。"
+  },
+  "lanes": [
+    {"id": "server", "label": "服务端", "kind": "lifeline", "role": "existing", "order": 0},
+    {"id": "client-c1", "label": "客户端 C1", "kind": "lifeline", "role": "existing", "order": 1},
+    {"id": "client-c2", "label": "客户端 C2", "kind": "lifeline", "role": "existing", "order": 2},
+    {"id": "client-cn", "label": "客户端 CN", "kind": "lifeline", "role": "existing", "order": 3}
+  ],
+  "nodes": [
+    {"id": "window-c1-first", "label": "发送", "kind": "slot", "parent": "client-c1", "role": "novel", "order": 0},
+    {"id": "window-c2", "label": "发送", "kind": "slot", "parent": "client-c2", "role": "novel", "order": 1},
+    {"id": "window-cn", "label": "发送", "kind": "slot", "parent": "client-cn", "role": "novel", "order": 2},
+    {"id": "window-c1-next", "label": "继续发送", "kind": "slot", "parent": "client-c1", "role": "novel", "order": 3},
+    {"id": "grant-source-c1-first", "label": "", "kind": "port", "parent": "server", "role": "existing", "order": 0},
+    {"id": "grant-source-c2", "label": "", "kind": "port", "parent": "server", "role": "existing", "order": 1},
+    {"id": "grant-source-cn", "label": "", "kind": "port", "parent": "server", "role": "existing", "order": 2},
+    {"id": "grant-source-c1-next", "label": "", "kind": "port", "parent": "server", "role": "existing", "order": 3}
+  ],
+  "edges": [
+    {"id": "grant-c1-first", "from": "grant-source-c1-first", "to": "window-c1-first", "kind": "control", "label": "发送许可", "route": "orthogonal", "to_side": "top", "notes": "深蓝箭头与灰色纵轴重合，标签紧贴箭头上方；箭头对齐窗口左边界。"},
+    {"id": "grant-c2", "from": "grant-source-c2", "to": "window-c2", "kind": "control", "route": "orthogonal", "to_side": "top", "notes": "深蓝箭头对齐窗口左边界。"},
+    {"id": "grant-cn", "from": "grant-source-cn", "to": "window-cn", "kind": "control", "route": "orthogonal", "to_side": "top", "notes": "深蓝箭头对齐窗口左边界。"},
+    {"id": "grant-c1-next", "from": "grant-source-c1-next", "to": "window-c1-next", "kind": "control", "route": "orthogonal", "to_side": "top", "notes": "深蓝箭头对齐窗口左边界。"},
+    {"id": "retained-data", "from": "window-c1-first", "to": "window-c1-next", "kind": "feedback", "head": "open", "notes": "灰色虚线从首个 C1 窗口右边界直接连接后一个 C1 窗口，不附加图内文字；正文解释未完成数据保留语义。"}
+  ],
+  "annotations": [
+    {"id": "coordinate-system", "text": "时间 / 参与者分类", "kind": "label", "notes": "底部时间轴向右带箭头，时间标签紧贴箭头端右下方；左侧分类纵轴无箭头并与第一条许可箭头重合。"},
+    {"id": "switch-gap", "text": "窗口切换间隔", "kind": "label", "notes": "每个可见发送块后均有等宽浅灰时间带；时间带顶部与服务端基线齐平、底部接触时间轴，并与相邻可见发送块连续相接。"},
+    {"id": "omitted-turns", "text": "纵向省略号 / 时间轴断点", "kind": "label", "notes": "分别表示 C2 与 CN 之间省略的其他客户端，以及时间轴上未展开的中间发送轮次。"},
+    {"id": "time-axis", "text": "时间", "kind": "label", "notes": "无数值刻度，只表达时间方向与顺序；标签位于横轴箭头端右下方。"}
+  ],
+  "legend": {
+    "mode": "none",
+    "notes": "所有视觉元素直接标注，无需图例。"
+  },
+  "notes": "v4 新建独立坐标系，不覆盖 v3；正式文字不小于 6 pt。"
+}

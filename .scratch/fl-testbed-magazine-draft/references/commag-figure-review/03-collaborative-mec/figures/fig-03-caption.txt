@@ -1,0 +1,2 @@
+Fig. 3. Illustration of collaborative video caching and processing framework
+deployed on MEC network.

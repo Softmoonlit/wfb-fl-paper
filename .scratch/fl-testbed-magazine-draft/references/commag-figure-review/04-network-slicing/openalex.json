@@ -1,0 +1,1079 @@
+{
+  "id": "https://openalex.org/W2612074600",
+  "doi": "https://doi.org/10.1109/mcom.2017.1600951",
+  "title": "Network Slicing in 5G: Survey and Challenges",
+  "display_name": "Network Slicing in 5G: Survey and Challenges",
+  "alternate_titles": [],
+  "publication_year": 2017,
+  "publication_date": "2017-05-01",
+  "ids": {
+    "openalex": "https://openalex.org/W2612074600",
+    "doi": "https://doi.org/10.1109/mcom.2017.1600951",
+    "mag": "2612074600"
+  },
+  "language": "en",
+  "primary_location": {
+    "id": "doi:10.1109/mcom.2017.1600951",
+    "doi": "https://doi.org/10.1109/mcom.2017.1600951",
+    "is_oa": false,
+    "landing_page_url": "https://doi.org/10.1109/mcom.2017.1600951",
+    "pdf_url": null,
+    "source": {
+      "id": "https://openalex.org/S158797327",
+      "display_name": "IEEE Communications Magazine",
+      "issn_l": "0163-6804",
+      "issn": [
+        "0163-6804",
+        "1558-1896"
+      ],
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": true,
+      "listed_in": [
+        "anvur-scientific",
+        "cwts-core",
+        "dongbi-a",
+        "jufo-2",
+        "norway-2",
+        "poland-200",
+        "russia-white-list-1"
+      ],
+      "host_organization": "https://openalex.org/P4310319808",
+      "host_organization_name": "Institute of Electrical and Electronics Engineers",
+      "host_organization_lineage": [
+        "https://openalex.org/P4310319808"
+      ],
+      "host_organization_lineage_names": [
+        "Institute of Electrical and Electronics Engineers"
+      ],
+      "type": "journal"
+    },
+    "license": null,
+    "license_id": null,
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "IEEE Communications Magazine",
+    "raw_type": "journal-article"
+  },
+  "parent_works": [],
+  "lineage": [
+    "https://openalex.org/W2612074600"
+  ],
+  "child_works_count": 0,
+  "type": "article",
+  "is_traditional": true,
+  "indexed_in": [
+    "crossref"
+  ],
+  "open_access": {
+    "is_oa": true,
+    "oa_status": "green",
+    "oa_url": "https://dspace.networks.imdea.org/bitstream/20.500.12761/1909/1/PhD_Telematic_Engineering_Sergi_Alcala_Marin.pdf",
+    "any_repository_has_fulltext": true
+  },
+  "authorships": [
+    {
+      "author_position": "first",
+      "author": {
+        "id": "https://openalex.org/A5050472384",
+        "display_name": "Xenofon Foukas",
+        "orcid": "https://orcid.org/0000-0002-1234-9096",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-1234-9096"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I98677209",
+          "display_name": "University of Edinburgh",
+          "ror": "https://ror.org/01nrxwf90",
+          "country_code": "GB",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I98677209"
+          ]
+        }
+      ],
+      "countries": [
+        "GB"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Xenofon Foukas",
+      "raw_affiliation_strings": [
+        "University of Edinburgh"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "University of Edinburgh",
+          "institution_ids": [
+            "https://openalex.org/I98677209"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5002406517",
+        "display_name": "Georgios Patounas",
+        "orcid": "https://orcid.org/0000-0003-0173-659X",
+        "observed_orcids": [
+          "https://orcid.org/0000-0003-0173-659X"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I2799829267",
+          "display_name": "Simula Research Laboratory",
+          "ror": "https://ror.org/00vn06n10",
+          "country_code": "NO",
+          "type": "facility",
+          "lineage": [
+            "https://openalex.org/I2799829267"
+          ]
+        }
+      ],
+      "countries": [
+        "NO"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Georgios Patounas",
+      "raw_affiliation_strings": [
+        "Simula Research Laboratory"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Simula Research Laboratory",
+          "institution_ids": [
+            "https://openalex.org/I2799829267"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "middle",
+      "author": {
+        "id": "https://openalex.org/A5071820821",
+        "display_name": "Ahmed Mustafa Elmokashfi",
+        "orcid": "https://orcid.org/0000-0001-9964-214X",
+        "observed_orcids": [
+          "https://orcid.org/0000-0001-9964-214X"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I2799829267",
+          "display_name": "Simula Research Laboratory",
+          "ror": "https://ror.org/00vn06n10",
+          "country_code": "NO",
+          "type": "facility",
+          "lineage": [
+            "https://openalex.org/I2799829267"
+          ]
+        }
+      ],
+      "countries": [
+        "NO"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Ahmed Elmokashfi",
+      "raw_affiliation_strings": [
+        "Simula Research Laboratory"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "Simula Research Laboratory",
+          "institution_ids": [
+            "https://openalex.org/I2799829267"
+          ]
+        }
+      ]
+    },
+    {
+      "author_position": "last",
+      "author": {
+        "id": "https://openalex.org/A5022046402",
+        "display_name": "Mahesh K. Marina",
+        "orcid": "https://orcid.org/0000-0002-6946-5143",
+        "observed_orcids": [
+          "https://orcid.org/0000-0002-6946-5143"
+        ]
+      },
+      "institutions": [
+        {
+          "id": "https://openalex.org/I98677209",
+          "display_name": "University of Edinburgh",
+          "ror": "https://ror.org/01nrxwf90",
+          "country_code": "GB",
+          "type": "education",
+          "lineage": [
+            "https://openalex.org/I98677209"
+          ]
+        }
+      ],
+      "countries": [
+        "GB"
+      ],
+      "is_corresponding": false,
+      "raw_author_name": "Mahesh K. Marina",
+      "raw_affiliation_strings": [
+        "University of Edinburgh"
+      ],
+      "raw_orcid": null,
+      "affiliations": [
+        {
+          "raw_affiliation_string": "University of Edinburgh",
+          "institution_ids": [
+            "https://openalex.org/I98677209"
+          ]
+        }
+      ]
+    }
+  ],
+  "institutions": [],
+  "countries_distinct_count": 2,
+  "institutions_distinct_count": 2,
+  "corresponding_author_ids": [],
+  "corresponding_institution_ids": [],
+  "apc_list": {
+    "value": 2995,
+    "currency": "USD",
+    "value_usd": 2995
+  },
+  "apc_paid": null,
+  "fwci": 67.2927,
+  "has_fulltext": true,
+  "cited_by_count": 1431,
+  "citation_normalized_percentile": {
+    "value": 0.99928048,
+    "is_in_top_1_percent": true,
+    "is_in_top_10_percent": true
+  },
+  "cited_by_percentile_year": {
+    "min": 99,
+    "max": 100
+  },
+  "biblio": {
+    "volume": "55",
+    "issue": "5",
+    "first_page": "94",
+    "last_page": "100"
+  },
+  "is_retracted": false,
+  "is_paratext": false,
+  "is_xpac": false,
+  "primary_topic": {
+    "id": "https://openalex.org/T10714",
+    "display_name": "Software-Defined Networks and 5G",
+    "score": 1.0,
+    "subfield": {
+      "id": "https://openalex.org/subfields/1705",
+      "display_name": "Computer Networks and Communications"
+    },
+    "field": {
+      "id": "https://openalex.org/fields/17",
+      "display_name": "Computer Science"
+    },
+    "domain": {
+      "id": "https://openalex.org/domains/3",
+      "display_name": "Physical Sciences"
+    }
+  },
+  "topics": [
+    {
+      "id": "https://openalex.org/T10714",
+      "display_name": "Software-Defined Networks and 5G",
+      "score": 1.0,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1705",
+        "display_name": "Computer Networks and Communications"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10847",
+      "display_name": "Advanced Optical Network Technologies",
+      "score": 0.00019999999494757503,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2208",
+        "display_name": "Electrical and Electronic Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    {
+      "id": "https://openalex.org/T10761",
+      "display_name": "Vehicular Ad Hoc Networks (VANETs)",
+      "score": 0.0,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2208",
+        "display_name": "Electrical and Electronic Engineering"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    }
+  ],
+  "keywords": [
+    {
+      "id": "https://openalex.org/keywords/network-slicing",
+      "display_name": "network slicing",
+      "score": 0.9350000023841858
+    },
+    {
+      "id": "https://openalex.org/keywords/5g",
+      "display_name": "5G",
+      "score": 0.9139999747276306
+    },
+    {
+      "id": "https://openalex.org/keywords/multi-service-networks",
+      "display_name": "multi-service networks",
+      "score": 0.7770000100135803
+    },
+    {
+      "id": "https://openalex.org/keywords/vertical-services",
+      "display_name": "vertical services",
+      "score": 0.5509999990463257
+    },
+    {
+      "id": "https://openalex.org/keywords/service-requirements",
+      "display_name": "service needs",
+      "score": 0.7149999737739563
+    },
+    {
+      "id": "https://openalex.org/keywords/open-research-questions",
+      "display_name": "open research questions",
+      "score": 0.7620000243186951
+    }
+  ],
+  "concepts": [
+    {
+      "id": "https://openalex.org/C41008148",
+      "wikidata": "https://www.wikidata.org/wiki/Q21198",
+      "display_name": "Computer science",
+      "level": 0,
+      "score": 0.8622235059738159
+    },
+    {
+      "id": "https://openalex.org/C2776190703",
+      "wikidata": "https://www.wikidata.org/wiki/Q488148",
+      "display_name": "Slicing",
+      "level": 2,
+      "score": 0.8248156309127808
+    },
+    {
+      "id": "https://openalex.org/C2780378061",
+      "wikidata": "https://www.wikidata.org/wiki/Q25351891",
+      "display_name": "Service (business)",
+      "level": 2,
+      "score": 0.5551422834396362
+    },
+    {
+      "id": "https://openalex.org/C177264268",
+      "wikidata": "https://www.wikidata.org/wiki/Q1514741",
+      "display_name": "Set (abstract data type)",
+      "level": 2,
+      "score": 0.5385524034500122
+    },
+    {
+      "id": "https://openalex.org/C2778464652",
+      "wikidata": "https://www.wikidata.org/wiki/Q309849",
+      "display_name": "Open research",
+      "level": 2,
+      "score": 0.5141268372535706
+    },
+    {
+      "id": "https://openalex.org/C26517878",
+      "wikidata": "https://www.wikidata.org/wiki/Q228039",
+      "display_name": "Key (lock)",
+      "level": 2,
+      "score": 0.5096175670623779
+    },
+    {
+      "id": "https://openalex.org/C2522767166",
+      "wikidata": "https://www.wikidata.org/wiki/Q2374463",
+      "display_name": "Data science",
+      "level": 1,
+      "score": 0.482496976852417
+    },
+    {
+      "id": "https://openalex.org/C101433766",
+      "wikidata": "https://www.wikidata.org/wiki/Q3543263",
+      "display_name": "Maturity (psychological)",
+      "level": 2,
+      "score": 0.47873398661613464
+    },
+    {
+      "id": "https://openalex.org/C184992742",
+      "wikidata": "https://www.wikidata.org/wiki/Q7243229",
+      "display_name": "Prime (order theory)",
+      "level": 2,
+      "score": 0.4246538281440735
+    },
+    {
+      "id": "https://openalex.org/C136764020",
+      "wikidata": "https://www.wikidata.org/wiki/Q466",
+      "display_name": "World Wide Web",
+      "level": 1,
+      "score": 0.31574031710624695
+    },
+    {
+      "id": "https://openalex.org/C38652104",
+      "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+      "display_name": "Computer security",
+      "level": 1,
+      "score": 0.24208837747573853
+    },
+    {
+      "id": "https://openalex.org/C33923547",
+      "wikidata": "https://www.wikidata.org/wiki/Q395",
+      "display_name": "Mathematics",
+      "level": 0,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C114614502",
+      "wikidata": "https://www.wikidata.org/wiki/Q76592",
+      "display_name": "Combinatorics",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C136264566",
+      "wikidata": "https://www.wikidata.org/wiki/Q159810",
+      "display_name": "Economy",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C199360897",
+      "wikidata": "https://www.wikidata.org/wiki/Q9143",
+      "display_name": "Programming language",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C138496976",
+      "wikidata": "https://www.wikidata.org/wiki/Q175002",
+      "display_name": "Developmental psychology",
+      "level": 1,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C162324750",
+      "wikidata": "https://www.wikidata.org/wiki/Q8134",
+      "display_name": "Economics",
+      "level": 0,
+      "score": 0.0
+    },
+    {
+      "id": "https://openalex.org/C15744967",
+      "wikidata": "https://www.wikidata.org/wiki/Q9418",
+      "display_name": "Psychology",
+      "level": 0,
+      "score": 0.0
+    }
+  ],
+  "mesh": [],
+  "locations_count": 3,
+  "locations": [
+    {
+      "id": "doi:10.1109/mcom.2017.1600951",
+      "doi": "https://doi.org/10.1109/mcom.2017.1600951",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1109/mcom.2017.1600951",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S158797327",
+        "display_name": "IEEE Communications Magazine",
+        "issn_l": "0163-6804",
+        "issn": [
+          "0163-6804",
+          "1558-1896"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": true,
+        "listed_in": [
+          "anvur-scientific",
+          "cwts-core",
+          "dongbi-a",
+          "jufo-2",
+          "norway-2",
+          "poland-200",
+          "russia-white-list-1"
+        ],
+        "host_organization": "https://openalex.org/P4310319808",
+        "host_organization_name": "Institute of Electrical and Electronics Engineers",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310319808"
+        ],
+        "host_organization_lineage_names": [
+          "Institute of Electrical and Electronics Engineers"
+        ],
+        "type": "journal"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "IEEE Communications Magazine",
+      "raw_type": "journal-article"
+    },
+    {
+      "id": "pmh:oai:dspace.networks.imdea.org:20.500.12761/1909",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://hdl.handle.net/20.500.12761/1909",
+      "pdf_url": "https://dspace.networks.imdea.org/bitstream/20.500.12761/1909/1/PhD_Telematic_Engineering_Sergi_Alcala_Marin.pdf",
+      "source": {
+        "id": "https://openalex.org/S7407055247",
+        "display_name": "IMDEA Networks Institute Digital Repository",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": null,
+        "host_organization_name": null,
+        "host_organization_lineage": [],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": "other-oa",
+      "license_id": "https://openalex.org/licenses/other-oa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": null,
+      "raw_type": "doctoral thesis"
+    },
+    {
+      "id": "pmh:oai:pure.ed.ac.uk:openaire/cd5f221d-27ef-4ac3-9120-8292d9e25102",
+      "doi": null,
+      "is_oa": true,
+      "landing_page_url": "https://www.research.ed.ac.uk/files/32883461/network_slicing_5g_final_version_1.pdf",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S4306400321",
+        "display_name": "Edinburgh Research Explorer (University of Edinburgh)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/I98677209",
+        "host_organization_name": "University of Edinburgh",
+        "host_organization_lineage": [
+          "https://openalex.org/I98677209"
+        ],
+        "host_organization_lineage_names": [],
+        "type": "repository"
+      },
+      "license": "other-oa",
+      "license_id": "https://openalex.org/licenses/other-oa",
+      "version": "submittedVersion",
+      "is_accepted": false,
+      "is_published": false,
+      "raw_source_name": "Foukas, X, Elmokashfi, A, Patounas, G & Marina, M K 2017, 'Network Slicing in 5G: Survey and Challenges' IEEE Communications Magazine, vol. 55, no. 5, pp. 94-100. https://doi.org/10.1109/MCOM.2017.1600951",
+      "raw_type": "info:eu-repo/semantics/contributionToPeriodical"
+    }
+  ],
+  "best_oa_location": {
+    "id": "pmh:oai:dspace.networks.imdea.org:20.500.12761/1909",
+    "doi": null,
+    "is_oa": true,
+    "landing_page_url": "https://hdl.handle.net/20.500.12761/1909",
+    "pdf_url": "https://dspace.networks.imdea.org/bitstream/20.500.12761/1909/1/PhD_Telematic_Engineering_Sergi_Alcala_Marin.pdf",
+    "source": {
+      "id": "https://openalex.org/S7407055247",
+      "display_name": "IMDEA Networks Institute Digital Repository",
+      "issn_l": null,
+      "issn": null,
+      "is_oa": false,
+      "is_in_doaj": false,
+      "is_core": false,
+      "listed_in": [],
+      "host_organization": null,
+      "host_organization_name": null,
+      "host_organization_lineage": [],
+      "host_organization_lineage_names": [],
+      "type": "repository"
+    },
+    "license": "other-oa",
+    "license_id": "https://openalex.org/licenses/other-oa",
+    "version": "submittedVersion",
+    "is_accepted": false,
+    "is_published": false,
+    "raw_source_name": null,
+    "raw_type": "doctoral thesis"
+  },
+  "sustainable_development_goals": [
+    {
+      "score": 0.651199996471405,
+      "id": "https://metadata.un.org/sdg/9",
+      "display_name": "Industry, innovation and infrastructure"
+    }
+  ],
+  "study_designs": [],
+  "awards": [],
+  "funders": [],
+  "has_content": {
+    "grobid_xml": true,
+    "pdf": true
+  },
+  "content_urls": {
+    "pdf": "https://content.openalex.org/works/W2612074600.pdf",
+    "grobid_xml": "https://content.openalex.org/works/W2612074600.grobid-xml"
+  },
+  "referenced_works_count": 98,
+  "referenced_works": [
+    "https://openalex.org/W74203006",
+    "https://openalex.org/W331141525",
+    "https://openalex.org/W1511856703",
+    "https://openalex.org/W1681426122",
+    "https://openalex.org/W1813449438",
+    "https://openalex.org/W1987618164",
+    "https://openalex.org/W2009139797",
+    "https://openalex.org/W2015365325",
+    "https://openalex.org/W2062227835",
+    "https://openalex.org/W2073004948",
+    "https://openalex.org/W2106247775",
+    "https://openalex.org/W2108296824",
+    "https://openalex.org/W2128569883",
+    "https://openalex.org/W2131138615",
+    "https://openalex.org/W2210774577",
+    "https://openalex.org/W2260783129",
+    "https://openalex.org/W2345842246",
+    "https://openalex.org/W2404475625",
+    "https://openalex.org/W2462459635",
+    "https://openalex.org/W2468115901",
+    "https://openalex.org/W2513031390",
+    "https://openalex.org/W2530656232",
+    "https://openalex.org/W2557944756",
+    "https://openalex.org/W2594265094",
+    "https://openalex.org/W2604174486",
+    "https://openalex.org/W2605997793",
+    "https://openalex.org/W2612759037",
+    "https://openalex.org/W2613010233",
+    "https://openalex.org/W2615459164",
+    "https://openalex.org/W2754368137",
+    "https://openalex.org/W2762605243",
+    "https://openalex.org/W2763542410",
+    "https://openalex.org/W2768480737",
+    "https://openalex.org/W2787753888",
+    "https://openalex.org/W2791838888",
+    "https://openalex.org/W2792819087",
+    "https://openalex.org/W2793519446",
+    "https://openalex.org/W2828463441",
+    "https://openalex.org/W2885747671",
+    "https://openalex.org/W2886583968",
+    "https://openalex.org/W2896068392",
+    "https://openalex.org/W2896336465",
+    "https://openalex.org/W2896958856",
+    "https://openalex.org/W2902656632",
+    "https://openalex.org/W2909877301",
+    "https://openalex.org/W2910790589",
+    "https://openalex.org/W2914868594",
+    "https://openalex.org/W2940662747",
+    "https://openalex.org/W2945085822",
+    "https://openalex.org/W2949104502",
+    "https://openalex.org/W2949564390",
+    "https://openalex.org/W2950203184",
+    "https://openalex.org/W2962883549",
+    "https://openalex.org/W2963507686",
+    "https://openalex.org/W2966891527",
+    "https://openalex.org/W2967040521",
+    "https://openalex.org/W2973330276",
+    "https://openalex.org/W2986807517",
+    "https://openalex.org/W2999899230",
+    "https://openalex.org/W3012048304",
+    "https://openalex.org/W3015911661",
+    "https://openalex.org/W3040783181",
+    "https://openalex.org/W3042918733",
+    "https://openalex.org/W3043844801",
+    "https://openalex.org/W3043957834",
+    "https://openalex.org/W3045926201",
+    "https://openalex.org/W3046185421",
+    "https://openalex.org/W3092164023",
+    "https://openalex.org/W3094059923",
+    "https://openalex.org/W3094568574",
+    "https://openalex.org/W3119575205",
+    "https://openalex.org/W3120581832",
+    "https://openalex.org/W3128341305",
+    "https://openalex.org/W3132420509",
+    "https://openalex.org/W3132526154",
+    "https://openalex.org/W3156624784",
+    "https://openalex.org/W3162724819",
+    "https://openalex.org/W3181493319",
+    "https://openalex.org/W3184510329",
+    "https://openalex.org/W3191674136",
+    "https://openalex.org/W3196457720",
+    "https://openalex.org/W3213612880",
+    "https://openalex.org/W4205159675",
+    "https://openalex.org/W4210606049",
+    "https://openalex.org/W4213442721",
+    "https://openalex.org/W4224303892",
+    "https://openalex.org/W4282941305",
+    "https://openalex.org/W4283014984",
+    "https://openalex.org/W4285193396",
+    "https://openalex.org/W4291955095",
+    "https://openalex.org/W4292074376",
+    "https://openalex.org/W4366200872",
+    "https://openalex.org/W4379619884",
+    "https://openalex.org/W4387149979",
+    "https://openalex.org/W4399852629",
+    "https://openalex.org/W4402352673",
+    "https://openalex.org/W4411551125",
+    "https://openalex.org/W6990228616"
+  ],
+  "related_works": [
+    "https://openalex.org/W2954022626",
+    "https://openalex.org/W2754368137",
+    "https://openalex.org/W2772470398",
+    "https://openalex.org/W3008924942",
+    "https://openalex.org/W2744055608",
+    "https://openalex.org/W3083174274",
+    "https://openalex.org/W7131908803",
+    "https://openalex.org/W3139241054",
+    "https://openalex.org/W7070455613",
+    "https://openalex.org/W2989178978"
+  ],
+  "abstract_inverted_index": {
+    "5G": [
+      0,
+      73
+    ],
+    "is": [
+      1,
+      44
+    ],
+    "envisioned": [
+      2
+    ],
+    "to": [
+      3,
+      38,
+      46,
+      53
+    ],
+    "be": [
+      4
+    ],
+    "a": [
+      5,
+      9,
+      15,
+      24,
+      36,
+      49,
+      78,
+      88,
+      103
+    ],
+    "multi-service": [
+      6
+    ],
+    "network": [
+      7,
+      27,
+      74
+    ],
+    "supporting": [
+      8
+    ],
+    "wide": [
+      10
+    ],
+    "range": [
+      11
+    ],
+    "of": [
+      12,
+      18,
+      60,
+      69,
+      98,
+      105
+    ],
+    "verticals": [
+      13
+    ],
+    "with": [
+      14
+    ],
+    "diverse": [
+      16
+    ],
+    "set": [
+      17
+    ],
+    "performance": [
+      19
+    ],
+    "and": [
+      20,
+      76,
+      83,
+      101
+    ],
+    "service": [
+      21
+    ],
+    "requirements.": [
+      22
+    ],
+    "Slicing": [
+      23
+    ],
+    "single": [
+      25
+    ],
+    "physical": [
+      26
+    ],
+    "into": [
+      28
+    ],
+    "multiple": [
+      29
+    ],
+    "isolated": [
+      30
+    ],
+    "logical": [
+      31
+    ],
+    "networks": [
+      32
+    ],
+    "has": [
+      33
+    ],
+    "emerged": [
+      34
+    ],
+    "as": [
+      35,
+      48
+    ],
+    "key": [
+      37
+    ],
+    "realizing": [
+      39
+    ],
+    "this": [
+      40,
+      58,
+      92
+    ],
+    "vision.": [
+      41
+    ],
+    "This": [
+      42
+    ],
+    "article": [
+      43
+    ],
+    "meant": [
+      45
+    ],
+    "act": [
+      47
+    ],
+    "survey,": [
+      50
+    ],
+    "the": [
+      51,
+      54,
+      67,
+      70,
+      96
+    ],
+    "first": [
+      52
+    ],
+    "authors'": [
+      55
+    ],
+    "knowledge,": [
+      56
+    ],
+    "on": [
+      57
+    ],
+    "topic": [
+      59
+    ],
+    "prime": [
+      61
+    ],
+    "interest.": [
+      62
+    ],
+    "We": [
+      63
+    ],
+    "begin": [
+      64
+    ],
+    "by": [
+      65
+    ],
+    "reviewing": [
+      66
+    ],
+    "state": [
+      68
+    ],
+    "art": [
+      71
+    ],
+    "in": [
+      72,
+      87
+    ],
+    "slicing": [
+      75
+    ],
+    "present": [
+      77
+    ],
+    "framework": [
+      79
+    ],
+    "for": [
+      80
+    ],
+    "bringing": [
+      81
+    ],
+    "together": [
+      82
+    ],
+    "discussing": [
+      84
+    ],
+    "existing": [
+      85
+    ],
+    "work": [
+      86
+    ],
+    "holistic": [
+      89
+    ],
+    "manner.": [
+      90
+    ],
+    "Using": [
+      91
+    ],
+    "framework,": [
+      93
+    ],
+    "we": [
+      94
+    ],
+    "evaluate": [
+      95
+    ],
+    "maturity": [
+      97
+    ],
+    "current": [
+      99
+    ],
+    "proposals": [
+      100
+    ],
+    "identify": [
+      102
+    ],
+    "number": [
+      104
+    ],
+    "open": [
+      106
+    ],
+    "research": [
+      107
+    ],
+    "questions.": [
+      108
+    ]
+  },
+  "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2612074600",
+  "counts_by_year": [
+    {
+      "year": 2026,
+      "cited_by_count": 197
+    },
+    {
+      "year": 2025,
+      "cited_by_count": 150
+    },
+    {
+      "year": 2024,
+      "cited_by_count": 145
+    },
+    {
+      "year": 2023,
+      "cited_by_count": 156
+    },
+    {
+      "year": 2022,
+      "cited_by_count": 167
+    },
+    {
+      "year": 2021,
+      "cited_by_count": 198
+    },
+    {
+      "year": 2020,
+      "cited_by_count": 193
+    },
+    {
+      "year": 2019,
+      "cited_by_count": 137
+    },
+    {
+      "year": 2018,
+      "cited_by_count": 78
+    },
+    {
+      "year": 2017,
+      "cited_by_count": 10
+    }
+  ],
+  "updated_date": "2026-11-16T12:05:36.265796",
+  "created_date": "2017-05-19T00:00:00"
+}

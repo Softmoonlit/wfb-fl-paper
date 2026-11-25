@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "id": "wfb-fl-figure2-v5",
+    "title": "发送权轮转、窗口切换与跨窗口续传",
+    "kind": "mechanism",
+    "system": {"name": "WFB-FL", "one_liner": "共享无线链路上的限时发送许可轮转"},
+    "figure_kind": "mechanism",
+    "column": "single",
+    "width_pt": 240,
+    "max_height_pt": 134,
+    "template": "mechanism",
+    "direction": "left-right",
+    "panels": 1,
+    "palette": "blue-outline",
+    "font": "helvetica",
+    "font_cjk": "source-han-sans",
+    "step_markers": "none",
+    "language": "zh",
+    "version": 5,
+    "mechanism": {
+      "group": "anatomy",
+      "groups": [],
+      "worked_example": false,
+      "base": "timeline",
+      "arrangement": "stacked-timeline",
+      "frame_template": "aligned",
+      "delta_marking": "none",
+      "zoom_callout": false,
+      "notes": "参与者分别成行，共享底部时间轴；左侧仅直接标注行名。"
+    },
+    "caption_draft": "发送权轮转、窗口切换与跨窗口续传。",
+    "open_questions": [],
+    "notes": "时间轴无数值刻度。等宽发送块和相邻窗口间等宽留白分别表示相同的窗口时长和切换间隔；断轴不参与比较。"
+  },
+  "lanes": [
+    {"id": "server", "label": "服务端", "kind": "lifeline", "role": "existing", "order": 0},
+    {"id": "client-c1", "label": "客户端 C1", "kind": "lifeline", "role": "existing", "order": 1},
+    {"id": "client-c2", "label": "客户端 C2", "kind": "lifeline", "role": "existing", "order": 2},
+    {"id": "client-cn", "label": "客户端 CN", "kind": "lifeline", "role": "existing", "order": 3}
+  ],
+  "nodes": [
+    {"id": "window-c1-first", "label": "发送", "kind": "slot", "parent": "client-c1", "role": "novel", "order": 0},
+    {"id": "window-c2", "label": "发送", "kind": "slot", "parent": "client-c2", "role": "novel", "order": 1},
+    {"id": "window-cn", "label": "发送", "kind": "slot", "parent": "client-cn", "role": "novel", "order": 2},
+    {"id": "window-c1-next", "label": "续传", "kind": "slot", "parent": "client-c1", "role": "novel", "order": 3},
+    {"id": "grant-source-c1-first", "label": "", "kind": "port", "parent": "server", "role": "existing", "order": 0},
+    {"id": "grant-source-c2", "label": "", "kind": "port", "parent": "server", "role": "existing", "order": 1},
+    {"id": "grant-source-cn", "label": "", "kind": "port", "parent": "server", "role": "existing", "order": 2},
+    {"id": "grant-source-c1-next", "label": "", "kind": "port", "parent": "server", "role": "existing", "order": 3}
+  ],
+  "edges": [
+    {"id": "grant-c1-first", "from": "grant-source-c1-first", "to": "window-c1-first", "kind": "control", "label": "发送许可", "route": "straight", "to_side": "top"},
+    {"id": "grant-c2", "from": "grant-source-c2", "to": "window-c2", "kind": "control", "route": "straight", "to_side": "top"},
+    {"id": "grant-cn", "from": "grant-source-cn", "to": "window-cn", "kind": "control", "route": "straight", "to_side": "top"},
+    {"id": "grant-c1-next", "from": "grant-source-c1-next", "to": "window-c1-next", "kind": "control", "route": "straight", "to_side": "top"}
+  ],
+  "annotations": [
+    {"id": "switch-gap", "text": "窗口切换间隔", "kind": "label", "notes": "在时间轴下用等宽括线标明 C1 到 C2、C2 到断点前、CN 到续传 C1 的间隔。用细虚线将括线端点投影到窗口边缘，C2 后的右端只接断点左缘。文字居中放在第一条括线下。"},
+    {"id": "omitted-clients", "text": "纵向省略号", "kind": "label", "notes": "表示省略了 C2 与 CN 之间的客户端。"},
+    {"id": "omitted-turns", "text": "时间轴断点", "kind": "label", "notes": "表示 C2 与 CN 之间未画出的发送轮次。"},
+    {"id": "time-axis", "text": "时间", "kind": "label", "notes": "无数值刻度，向右表示时间推进。"}
+  ],
+  "legend": {"mode": "none", "notes": "各元素直接标注。"},
+  "notes": "C1、C2、CN 表示链路层活跃队列中的轮转次序，不代表作业级 FL 参与集合。"
+}

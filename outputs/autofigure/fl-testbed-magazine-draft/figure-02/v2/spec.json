@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "id": "wfb-fl-figure2-v2",
+    "title": "发送权轮转、窗口切换与跨窗口续传",
+    "kind": "mechanism",
+    "system": {
+      "name": "WFB-FL",
+      "one_liner": "共享无线链路上的限时发送许可轮转"
+    },
+    "figure_kind": "mechanism",
+    "column": "double",
+    "width_pt": 504,
+    "max_height_pt": 160,
+    "template": "mechanism",
+    "direction": "left-right",
+    "panels": 1,
+    "palette": "blue-outline",
+    "font": "helvetica",
+    "font_cjk": "source-han-sans",
+    "step_markers": "none",
+    "language": "zh",
+    "version": 2,
+    "mechanism": {
+      "group": "anatomy",
+      "groups": [],
+      "worked_example": false,
+      "base": "timeline",
+      "arrangement": "stacked-timeline",
+      "frame_template": "aligned",
+      "delta_marking": "none",
+      "zoom_callout": false,
+      "notes": "服务端与 C1、C2、…、CN 采用参与者时序行；所有行共享同一时间轴，不表示独立物理信道。"
+    },
+    "caption_draft": "发送权轮转、窗口切换与跨窗口续传。服务端按活跃队列顺序依次授予固定时长的发送窗口；窗口到期后客户端停发，未完成数据保留至下次许可继续。",
+    "open_questions": [],
+    "notes": "图中客户端编号表示当前活跃队列中的顺序，不表示作业级 FL 参与集合；用户已确认不在本图绘制客户端选择过程。"
+  },
+  "lanes": [
+    {"id": "server", "label": "服务端", "kind": "lifeline", "role": "existing", "order": 0},
+    {"id": "client-c1", "label": "客户端 C1", "kind": "lifeline", "role": "existing", "order": 1},
+    {"id": "client-c2", "label": "客户端 C2", "kind": "lifeline", "role": "existing", "order": 2},
+    {"id": "clients-omitted", "label": "⋮", "kind": "lifeline", "role": "existing", "order": 3},
+    {"id": "client-cn", "label": "客户端 CN", "kind": "lifeline", "role": "existing", "order": 4}
+  ],
+  "nodes": [
+    {"id": "window-c1-first", "label": "限时发送窗口", "kind": "slot", "parent": "client-c1", "role": "novel", "order": 0},
+    {"id": "window-c2", "label": "发送", "kind": "slot", "parent": "client-c2", "role": "novel", "order": 1},
+    {"id": "window-cn", "label": "发送", "kind": "slot", "parent": "client-cn", "role": "novel", "order": 2},
+    {"id": "window-c1-next", "label": "继续发送", "kind": "slot", "parent": "client-c1", "role": "novel", "order": 3},
+    {"id": "grant-source-c1-first", "label": "", "kind": "port", "parent": "server", "role": "existing", "order": 0},
+    {"id": "grant-source-c2", "label": "", "kind": "port", "parent": "server", "role": "existing", "order": 1},
+    {"id": "grant-source-cn", "label": "", "kind": "port", "parent": "server", "role": "existing", "order": 2},
+    {"id": "grant-source-c1-next", "label": "", "kind": "port", "parent": "server", "role": "existing", "order": 3}
+  ],
+  "edges": [
+    {"id": "grant-c1-first", "from": "grant-source-c1-first", "to": "window-c1-first", "kind": "control", "label": "发送许可", "route": "orthogonal", "to_side": "top"},
+    {"id": "grant-c2", "from": "grant-source-c2", "to": "window-c2", "kind": "control", "route": "orthogonal", "to_side": "top"},
+    {"id": "grant-cn", "from": "grant-source-cn", "to": "window-cn", "kind": "control", "route": "orthogonal", "to_side": "top"},
+    {"id": "grant-c1-next", "from": "grant-source-c1-next", "to": "window-c1-next", "kind": "control", "route": "orthogonal", "to_side": "top"},
+    {"id": "retained-data", "from": "window-c1-first", "to": "window-c1-next", "kind": "feedback", "label": "剩余数据保留", "head": "open", "notes": "灰色虚线；箭头表示时间延续，等待期间数据保留，不表示无线发送。"}
+  ],
+  "annotations": [
+    {"id": "active-order", "text": "活跃队列顺序  C1 → C2 → … → CN", "kind": "label"},
+    {"id": "switch-gap", "text": "窗口切换间隔", "kind": "bracket", "notes": "第一处切换间隔使用引线标注；其余等宽浅灰竖带复用相同语义。"},
+    {"id": "stop-at-deadline", "text": "到期停发", "kind": "label", "notes": "附着在 window-c1-first 右边界；暗红细竖线与文字共同编码。"},
+    {"id": "omitted-turns", "text": "…", "kind": "label", "notes": "表示 C2 与 CN 之间省略的其余活跃客户端窗口。"},
+    {"id": "time-axis", "text": "时间", "kind": "label"}
+  ],
+  "legend": {
+    "mode": "none",
+    "notes": "所有视觉元素均直接标注，无需图例。"
+  },
+  "notes": "参考 nsdi26-023_fig9、osdi23-020_fig9 的紧凑时间轴密度，以及 nsdi24-061_fig3 的短窗口并置方式；不复用其科学模块。绘制时不读取旧 Figure 2 SVG。"
+}

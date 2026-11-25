@@ -1,0 +1,24 @@
+{
+ "svg": "outputs/autofigure/fl-testbed-magazine-draft/figure-01/v6/fig.svg",
+ "spec": "outputs/autofigure/fl-testbed-magazine-draft/figure-01/v6/spec.json",
+ "width": 504.0,
+ "height": 180.0,
+ "errors": 0,
+ "warnings": 1,
+ "findings": [
+  {
+   "severity": "warn",
+   "code": "title.centre",
+   "message": "title \"客户端 1…N\" of c:clients sits +3.0 pt off the centre of its headroom (30–61); shift it by -3.0 pt",
+   "elements": [
+    "c:clients"
+   ],
+   "bbox": [
+    383,
+    44.500000915527345,
+    427,
+    52.500000915527345
+   ]
+  }
+ ]
+}

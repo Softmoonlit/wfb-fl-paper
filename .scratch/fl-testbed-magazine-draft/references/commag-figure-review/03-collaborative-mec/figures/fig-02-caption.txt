@@ -1,0 +1,4 @@
+Fig. 2.
+Block diagram showing tasks of different mobile applications in (a) image processing domain (Canny-edge detection); (b) ubiquitous health-care
+domain (Stress quantiﬁcation). The blue blocks in these applications represent the computationally-intensive tasks of the applications that can be ofﬂoaded to
+the remote resources (edge and cloud); (c) Comparison of different startegies to execute computationally-intensive mobile applications.

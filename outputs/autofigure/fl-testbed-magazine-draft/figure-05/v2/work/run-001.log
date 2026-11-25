@@ -1,0 +1,31 @@
+start 2026-11-25T15:28:47+08:00
+
+============================================================
+Paper Method 到 SVG 图标替换流程 (Label 模式增强版 + Box合并)
+============================================================
+Provider: openai_response
+输出目录: /home/kilome/projects/wfb-ng-fl/outputs/autofigure/fl-testbed-magazine-draft/figure-05/v2/work/run-001
+输入模式: imported_figure
+导入图片: /tmp/tmpcw541a5d/generated.png
+SVG模型: gpt-6.2-sol
+SAM提示词: icon
+最低置信度: 0.5
+SAM后端: roboflow
+执行到步骤: 1
+占位符模式: label
+优化迭代次数: 0
+Box合并阈值: 0.9
+4K等比例放大: 关闭
+============================================================
+============================================================
+步骤一：跳过生图，使用已有的第一阶段图片
+============================================================
+输入图片: /tmp/tmpcw541a5d/generated.png
+4K等比例放大: 关闭
+图片已保存: /home/kilome/projects/wfb-ng-fl/outputs/autofigure/fl-testbed-magazine-draft/figure-05/v2/work/run-001/figure.png
+
+============================================================
+已在步骤 1 后停止
+============================================================
+PNG： /home/kilome/projects/wfb-ng-fl/outputs/autofigure/fl-testbed-magazine-draft/figure-05/v2/work/run-001/figure.png
+finish 2026-11-25T15:29:55+08:00 status=0
