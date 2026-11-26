@@ -17,7 +17,8 @@ Label: wayfinder:map
 
 ## Decisions so far
 
-<!-- 本次建图的共识记在 Notes，此处索引后续已解决的决定。 -->
+- [研究内容应讲哪些平台设计？](issues/01-platform-design.md)：以无线收发基础和五层架构起笔，随后用稳定主流程图与机制局部放大图，按一轮联邦学习的执行顺序讲解全部机制。
+
 
 ## Not yet specified
 
