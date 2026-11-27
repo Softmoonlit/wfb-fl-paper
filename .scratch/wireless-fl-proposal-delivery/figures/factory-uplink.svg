@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" fill="#15383e" role="img" aria-labelledby="title desc">
+  <title id="title">质检终端训练结束后，经同一接入点回传各自的模型更新</title>
+  <desc id="desc">上方产线靠近接入点。下方产线与接入点之间隔着金属货架，更新可能晚到。服务器收齐所有有效更新后开始聚合。</desc>
+  <defs>
+    <marker id="up" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#207972"/></marker>
+    <marker id="late" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a9602b"/></marker>
+  </defs>
+  <g stroke="#207972" stroke-width="2" fill="#eef6f3">
+    <rect x="10" y="43" width="158" height="74" rx="9"/>
+    <rect x="10" y="197" width="158" height="74" rx="9"/>
+  </g>
+  <g text-anchor="middle" font-size="26" font-weight="bold">
+    <text x="89" y="90">质检终端 A</text><text x="89" y="245">质检终端 B</text>
+  </g>
+  <path d="M170 80 Q290 80 389 137" fill="none" stroke="#207972" stroke-width="4" marker-end="url(#up)"/>
+  <text x="207" y="62" font-size="24">靠近接入点</text>
+  <path d="M170 235 H242 M289 230 Q343 222 389 174" fill="none" stroke="#a9602b" stroke-width="4" stroke-dasharray="9 6" marker-end="url(#late)"/>
+  <g stroke="#785744" stroke-width="5" fill="#d5ae87">
+    <path d="M246 257 V192 M285 257 V192 M242 222 H290 M242 248 H290" fill="none"/>
+    <rect x="252" y="207" width="10" height="12"/><rect x="270" y="233" width="10" height="12"/>
+  </g>
+  <text x="213" y="291" font-size="24" fill="#894b22">金属货架</text>
+  <g text-anchor="middle" font-size="24">
+    <rect x="397" y="117" width="121" height="77" rx="10" fill="#eef3f4" stroke="#517078" stroke-width="2"/>
+    <text x="457" y="147">无线</text><text x="457" y="178">接入点</text>
+    <path d="M521 155 H565" fill="none" stroke="#207972" stroke-width="4" marker-end="url(#up)"/>
+    <rect x="572" y="117" width="136" height="77" rx="10" fill="#183f49"/>
+    <text x="640" y="165" fill="#fff" font-weight="bold">服务器</text>
+    <text x="640" y="232">收齐更新</text><text x="640" y="265">才能聚合</text>
+  </g>
+</svg>

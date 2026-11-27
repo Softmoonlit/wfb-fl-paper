@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 180" width="444" height="540" font-family="'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="7" fill="#25313c" data-spec="wfb-fl-figure1-v6" data-spec-version="6">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 5 5" refX="4.5" refY="2.5" markerWidth="4.5" markerHeight="4.5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0.5 L4.5 2.5 L0 4.5 Z" fill="#326b9b"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 5 5" refX="4.5" refY="2.5" markerWidth="4.5" markerHeight="4.5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0.5 L4.5 2.5 L0 4.5 Z" fill="#b16b36"/>
+    </marker>
+    <marker id="arrow-ink" viewBox="0 0 5 5" refX="4.5" refY="2.5" markerWidth="4.5" markerHeight="4.5" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0.5 L4.5 2.5 L0 4.5 Z" fill="#596571"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="504" height="180" fill="#ffffff"/>
+  <g id="a:wireless-region" data-kind="annotation">
+    <rect x="252" y="30" width="62" height="141" fill="#f4f7f9"/>
+    <line x1="252" y1="30" x2="252" y2="171" stroke="#c4cdd4" stroke-width="0.45"/>
+    <line x1="314" y1="30" x2="314" y2="171" stroke="#c4cdd4" stroke-width="0.45"/>
+    <text x="283.00" y="101.66" font-size="7" text-anchor="middle" fill="#596571">无线链路</text>
+  </g>
+  <g id="c:server" data-kind="container" data-role="existing">
+    <rect x="174" y="30" width="72" height="141" rx="1.5" fill="#ffffff" stroke="#88939c" stroke-width="0.6"/>
+    <text x="210.00" y="48.04" font-size="8" text-anchor="middle" fill="#25313c" font-weight="bold">服务端</text>
+  </g>
+  <g id="c:clients" data-kind="container" data-role="existing">
+    <g data-replica="2">
+      <rect x="326" y="30" width="170" height="135" rx="1.5" fill="#ffffff" stroke="#c3cbd1" stroke-width="0.6"/>
+    </g>
+    <g data-replica="1">
+      <rect x="323" y="33" width="170" height="135" rx="1.5" fill="#ffffff" stroke="#c3cbd1" stroke-width="0.6"/>
+    </g>
+    <rect x="320" y="36" width="170" height="135" rx="1.5" fill="#ffffff" stroke="#88939c" stroke-width="0.6"/>
+    <text x="405.00" y="51.54" font-size="8" text-anchor="middle" fill="#25313c" font-weight="bold">客户端 1…N</text>
+  </g>
+  <g id="e:downlink" data-kind="edge" data-from="global-model" data-to="local-model" data-edge-kind="data" data-step="1">
+    <path d="M234 71 H329.4" fill="none" stroke="#326b9b" stroke-width="1.1" marker-end="url(#arrow-blue)" stroke-linejoin="round"/>
+  </g>
+  <g id="e:model-input" data-kind="edge" data-from="local-model" data-to="training" data-edge-kind="data">
+    <path d="M368 71 H379.4" fill="none" stroke="#596571" stroke-width="0.7" marker-end="url(#arrow-ink)" stroke-linejoin="round"/>
+  </g>
+  <g id="e:data-input" data-kind="edge" data-from="local-data" data-to="training" data-edge-kind="data">
+    <path d="M404 111 V81.6" fill="none" stroke="#596571" stroke-width="0.7" marker-end="url(#arrow-ink)" stroke-linejoin="round"/>
+  </g>
+  <g id="e:training-output" data-kind="edge" data-from="training" data-to="update" data-edge-kind="data">
+    <path d="M428 71 H439.4" fill="none" stroke="#596571" stroke-width="0.7" marker-end="url(#arrow-ink)" stroke-linejoin="round"/>
+  </g>
+  <g id="e:uplink" data-kind="edge" data-from="update" data-to="aggregation" data-edge-kind="data" data-step="3">
+    <path d="M462 81 V157 H246 V135 H234.6" fill="none" stroke="#b16b36" stroke-width="1.1" marker-end="url(#arrow-orange)" stroke-linejoin="round"/>
+  </g>
+  <g id="e:next-round" data-kind="edge" data-from="aggregation" data-to="global-model" data-edge-kind="feedback">
+    <path d="M210 125 V81.6" fill="none" stroke="#596571" stroke-width="0.7" marker-end="url(#arrow-ink)" stroke-linejoin="round"/>
+  </g>
+  <g id="a:next-round-label" data-kind="annotation" data-attached-to="next-round">
+    <text x="229.50" y="106.78" font-size="6" text-anchor="middle" fill="#596571">进入下一轮</text>
+  </g>
+  <g id="n:algorithm" data-kind="node" data-role="existing">
+    <rect x="6" y="30" width="136" height="18" rx="1.2" fill="#f2f4f6" stroke="#9ba5ae" stroke-width="0.6"/>
+    <text x="74.00" y="41.66" font-size="7" text-anchor="middle" fill="#25313c">联邦学习算法层</text>
+  </g>
+  <g id="n:runtime" data-kind="node" data-role="novel">
+    <rect x="6" y="51" width="136" height="24" rx="1.2" fill="#f2f4f6" stroke="#9ba5ae" stroke-width="0.6"/>
+    <text x="74.00" y="60.66" font-size="7" text-anchor="middle" fill="#25313c">联邦学习运行层</text>
+    <text x="74.00" y="71.28" font-size="6" text-anchor="middle" fill="#596571">发布/等待 · 提交/收齐</text>
+  </g>
+  <g id="n:transport" data-kind="node" data-role="novel">
+    <rect x="6" y="78" width="136" height="24" rx="1.2" fill="#f2f4f6" stroke="#9ba5ae" stroke-width="0.6"/>
+    <text x="74.00" y="87.66" font-size="7" text-anchor="middle" fill="#25313c">传输适配层</text>
+    <text x="74.00" y="98.20" font-size="6" text-anchor="middle" fill="#596571">UFTP · HTTP PUT/TCP</text>
+  </g>
+  <g id="n:link" data-kind="node" data-role="novel">
+    <rect x="6" y="114" width="136" height="27" rx="1.2" fill="#f2f4f6" stroke="#9ba5ae" stroke-width="0.6"/>
+    <text x="74.00" y="123.66" font-size="7" text-anchor="middle" fill="#25313c">链路控制层</text>
+    <text x="74.00" y="135.78" font-size="6" text-anchor="middle" fill="#596571">FEC · 发送权 · 队列</text>
+  </g>
+  <g id="n:radio" data-kind="node" data-role="existing">
+    <rect x="6" y="147" width="136" height="24" rx="1.2" fill="#f2f4f6" stroke="#9ba5ae" stroke-width="0.6"/>
+    <text x="74.00" y="156.66" font-size="7" text-anchor="middle" fill="#25313c">无线收发层</text>
+    <text x="74.00" y="167.28" font-size="6" text-anchor="middle" fill="#596571">帧注入 · monitor 接收</text>
+  </g>
+  <g id="a:tun-boundary" data-kind="annotation">
+    <line x1="6" y1="108" x2="142" y2="108" stroke="#88939c" stroke-width="0.6"/>
+    <rect x="10" y="102.5" width="128" height="11" fill="#ffffff"/>
+    <text x="74.00" y="110.28" font-size="6" text-anchor="middle" fill="#4f5b65">TUN 虚拟网络接口（上层 IP 数据边界）</text>
+  </g>
+  <g id="n:global-model" data-kind="node" data-role="existing" data-parent="server">
+    <rect x="186" y="61" width="48" height="20" rx="1.2" fill="#f4f6f7" stroke="#9ba5ae" stroke-width="0.6"/>
+    <text x="210.00" y="73.66" font-size="7" text-anchor="middle" fill="#25313c">全局模型</text>
+  </g>
+  <g id="n:aggregation" data-kind="node" data-role="existing" data-parent="server" data-symbol="step">
+    <rect x="186" y="125" width="48" height="20" rx="1.2" fill="#e6eff6" stroke="#7695af" stroke-width="0.6"/>
+    <text x="214.50" y="137.66" font-size="7" text-anchor="middle" fill="#25313c">全局聚合</text>
+  </g>
+  <g id="n:local-model" data-kind="node" data-role="existing" data-parent="clients">
+    <rect x="330" y="61" width="38" height="20" rx="1.2" fill="#f4f6f7" stroke="#9ba5ae" stroke-width="0.6"/>
+    <text x="349.00" y="73.66" font-size="7" text-anchor="middle" fill="#25313c">全局模型</text>
+  </g>
+  <g id="n:training" data-kind="node" data-role="existing" data-parent="clients" data-symbol="step">
+    <rect x="380" y="61" width="48" height="20" rx="1.2" fill="#e6eff6" stroke="#7695af" stroke-width="0.6"/>
+    <text x="408.50" y="73.66" font-size="7" text-anchor="middle" fill="#25313c">本地训练</text>
+  </g>
+  <g id="n:update" data-kind="node" data-role="existing" data-parent="clients">
+    <rect x="440" y="61" width="44" height="20" rx="1.2" fill="#f4f6f7" stroke="#9ba5ae" stroke-width="0.6"/>
+    <text x="462.00" y="73.66" font-size="7" text-anchor="middle" fill="#25313c">模型更新</text>
+  </g>
+  <g id="n:local-data" data-kind="node" data-role="existing" data-parent="clients">
+    <rect x="380" y="111" width="48" height="20" rx="1.2" fill="#f4f6f7" stroke="#9ba5ae" stroke-width="0.6"/>
+    <text x="404.00" y="123.66" font-size="7" text-anchor="middle" fill="#25313c">本地数据</text>
+  </g>
+  <g id="s:1" data-kind="step" data-attached-to="downlink">
+    <circle cx="246.5" cy="65.5" r="4" fill="#ffffff" stroke="#326b9b" stroke-width="0.6"/>
+    <text x="246.50" y="67.65" font-size="6" text-anchor="middle" fill="#326b9b">1</text>
+    <text x="290.00" y="65.78" font-size="6" text-anchor="middle" fill="#326b9b">发布全局模型（UFTP）</text>
+  </g>
+  <g id="s:2" data-kind="step" data-attached-to="training">
+    <circle cx="387" cy="71" r="4" fill="#ffffff" stroke="#25313c" stroke-width="0.6"/>
+    <text x="387.00" y="73.15" font-size="6" text-anchor="middle" fill="#25313c">2</text>
+  </g>
+  <g id="s:3" data-kind="step" data-attached-to="uplink">
+    <circle cx="270" cy="151" r="4" fill="#ffffff" stroke="#b16b36" stroke-width="0.6"/>
+    <text x="270.00" y="153.10" font-size="6" text-anchor="middle" fill="#b16b36">3</text>
+    <text x="336.00" y="152.53" font-size="6" text-anchor="middle" fill="#b16b36">提交模型更新（HTTP PUT/TCP）</text>
+  </g>
+  <g id="s:4" data-kind="step" data-attached-to="aggregation">
+    <circle cx="193" cy="135" r="4" fill="#ffffff" stroke="#25313c" stroke-width="0.6"/>
+    <text x="193.00" y="137.15" font-size="6" text-anchor="middle" fill="#25313c">4</text>
+  </g>
+  <g id="a:profile-heading" data-kind="annotation">
+    <text x="74.00" y="12.54" font-size="8" text-anchor="middle" fill="#25313c" font-weight="bold">五层逻辑结构</text>
+  </g>
+  <g id="a:profile-shared" data-kind="annotation">
+    <text x="74.00" y="24.28" font-size="6" text-anchor="middle" fill="#596571">服务端与客户端共用</text>
+  </g>
+  <g id="a:workflow-heading" data-kind="annotation">
+    <text x="335.00" y="12.54" font-size="8" text-anchor="middle" fill="#25313c" font-weight="bold">模型交换与训练闭环</text>
+  </g>
+</svg>
