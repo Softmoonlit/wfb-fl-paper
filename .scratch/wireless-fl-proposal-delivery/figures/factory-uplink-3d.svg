@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 56 900 520" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">工厂质检场景中的无线回传</title>
+  <desc id="figure-description">两台终端位于车间的不同位置。终端 A 通过较短的无遮挡无线链路回传。终端 B 与接入点相距较远，直线路径经过金属货架，仍可回传。接入点通过有线网络连接服务端。</desc>
+  <rect id="paper" y="56" width="900" height="520" fill="#fff"/>
+
+  <g id="room" aria-label="车间轮廓" fill="none" stroke="#b6b6b6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 32,228 L 123,94 H 747 V 313 H 123 V 94"/>
+    <path d="M 32,228 V 540 H 868 L 747,313 M 123,313 L 32,540"/>
+  </g>
+  <g id="work-areas" aria-label="产线区" fill="#f1f1f1">
+    <path d="M 103,423 H 235 L 221,476 H 75 Z"/>
+    <path d="M 468,383 H 592 L 606,431 H 468 Z"/>
+  </g>
+
+  <g id="equipment" fill="none" stroke="#363636" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+    <g id="terminal-b" aria-label="终端 B">
+      <rect x="118" y="368" width="66" height="42" rx="3" fill="#fff"/>
+      <path d="M 118,402 H 184 M 151,410 V 421 M 137,421 H 165"/>
+    </g>
+    <g id="terminal-a" aria-label="终端 A">
+      <rect x="491" y="324" width="66" height="42" rx="3" fill="#fff"/>
+      <path d="M 491,358 H 557 M 524,366 V 377 M 510,377 H 538"/>
+    </g>
+    <g id="metal-shelf" aria-label="金属货架">
+      <rect x="315" y="248" width="118" height="109" fill="#fff" stroke="none"/>
+      <path d="M 315,364 V 248 H 433 V 364 M 315,275 H 433 M 315,304 H 433 M 315,333 H 433 M 315,357 H 433"/>
+      <rect x="326" y="258" width="24" height="17" fill="#fff"/>
+      <rect x="393" y="284" width="28" height="20" fill="#fff"/>
+      <rect x="337" y="338" width="33" height="19" fill="#fff"/>
+    </g>
+    <g id="access-point" aria-label="接入点">
+      <rect x="606" y="163" width="68" height="26" rx="4" fill="#fff"/>
+      <path d="M 614,163 V 144 M 666,163 V 144 M 622,176 H 629"/>
+    </g>
+    <g id="server" aria-label="服务端">
+      <rect x="767" y="146" width="58" height="58" rx="3" fill="#fff"/>
+      <path d="M 767,165 H 825 M 767,185 H 825 M 779,155 H 784 M 779,175 H 784 M 779,194 H 784"/>
+    </g>
+  </g>
+
+  <g id="links" fill="none" stroke="#363636" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+    <g id="wireless-b" aria-label="终端 B 至接入点，经过金属货架的无线回传">
+      <path d="M 190,389 L 598,176" stroke="#fff" stroke-width="7"/>
+      <path d="M 190,389 L 598,176" stroke-dasharray="9 7"/>
+      <path d="M 587,175 L 598,176 L 592,186"/>
+    </g>
+    <g id="wireless-a" aria-label="终端 A 至接入点，无遮挡的无线回传">
+      <path d="M 544,316 L 626,197 M 615,201 L 626,197 L 625,209"/>
+    </g>
+    <path id="ethernet" aria-label="接入点至服务端的有线连接" d="M 674,176 H 720 V 156 H 767" stroke-linejoin="miter"/>
+  </g>
+
+  <g id="labels" aria-label="设备标注" fill="#292929" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" text-anchor="middle">
+    <text x="151" y="454">终端 B</text>
+    <text x="524" y="411">终端 A</text>
+    <text x="374" y="396">金属货架</text>
+    <text x="640" y="131">接入点</text>
+    <text x="796" y="238">服务端</text>
+  </g>
+</svg>

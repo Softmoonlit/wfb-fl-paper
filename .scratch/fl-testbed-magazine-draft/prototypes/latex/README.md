@@ -1,14 +1,14 @@
 # 中文 LaTeX 排版稿
 
-本目录是《WFB-FL：面向真实无线链路的联邦学习实验平台》的中文双栏 LaTeX 工程。以 IEEE 认可的 `IEEEtran` journal 双栏模板为基础，按 IEEE Communications Magazine / ComSoc 风格关闭节与小节编号，并调整图表位置与题注。使用 XeLaTeX 编译，中文采用 TeX Live 随附的 Fandol 字体。当前为中文工作稿；摘要、作者信息、作者简介与参考文献尚未补齐，最终英文稿仍须核对总词数和页数。
+本目录是《面向无线网络环境的可信联邦学习平台设计与实现》的中文双栏 LaTeX 工程。以 IEEE 认可的 `IEEEtran` journal 双栏模板为基础，按 IEEE Communications Magazine / ComSoc 风格关闭节与小节编号，并调整图表位置与题注。使用 XeLaTeX 编译，中文采用 TeX Live 随附的 Fandol 字体。当前为中文工作稿；摘要、作者信息、作者简介与参考文献尚未补齐，最终英文稿仍须核对总词数和页数。
 
 ## 文件与编辑入口
 
 - `main.tex`：文档设置、文章标题、摘要占位及正文入口。
 - `sections/01-introduction.tex`：引言。
-- `sections/02-platform-comparison.tex`：无线实验平台比较，以及 Table 1。
-- `sections/03-architecture.tex`：WFB-FL 架构与运行机制，以及 Figure 1、2、3。
-- `sections/04-experiments.tex`：真实硬件实验，以及 Figure 4、5。
+- `sections/02-platform-comparison.tex`：无线通信方案比较，以及 Table 1。
+- `sections/03-architecture.tex`：WEFT 架构与运行机制，以及 Figure 1、2、3。
+- `sections/04-experiments.tex`：真实硬件实验设置与对照示意，以及 Figure 4、5。
 - `sections/05-discussion.tex`：讨论与展望。
 - `figures/figure1.pdf` 至 `figure3.pdf` 及 `figure4.png`、`figure5.png`：五张图的独立副本，工程不依赖外部目录。
 - `latexmkrc`：指定 XeLaTeX 的编译配置。
@@ -75,4 +75,4 @@ Figure 1 跨双栏，在五层架构段引用；Figure 2、3 采用单栏，分�
 
 以上为排版核对，不代表摘要、参考文献、作者资料或实验一手证据已经完成。
 
-摘要仍为原稿中的 `[待定稿后撰写]`。源稿未提供作者、单位或参考文献，本次不补写。正式使用第 4 节前，应以十客户端原始记录整体替换两张预览图并补入结果。
+摘要仍为原稿中的 `[待定稿后撰写]`。源稿未提供作者、单位或参考文献，本次不补写。第 4 节的正式结果与对应的十客户端原始记录仍待补入，两张图目前均为预览。
