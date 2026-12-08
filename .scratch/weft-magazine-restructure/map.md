@@ -1,0 +1,36 @@
+# WEFT Magazine 章节重构与配图升级路线图
+
+Label: wayfinder:map
+
+## Destination
+
+以 [IEEE-Communications-Magazine中文初稿.md](../fl-testbed-magazine-draft/prototypes/IEEE-Communications-Magazine中文初稿.md) 为唯一底稿，完成面向 IEEE Communications Magazine 的四节式结构大修规范与逐节原型定案：（1）将原“引言”与“无线实验平台比较”在逻辑上无缝合并为单一“引言”章节（保留 `Table 1`），并在节末总结 WEFT 的核心创新点；（2）将“WEFT 架构与运行机制”按内容组织逻辑拆分为清晰的二级小标题，升级重构 `Figure 1` 以呈现无线联邦学习网络实体（计算板卡、无线网卡、外置天线）与端到端工作流程（并为待实现的运行层隐私保护预留后续接入锚点）；（3）将末节扩充至至少一整栏，包含平台边界讨论、4–5 个带粗体导语的详细未来工作 bullet 与全文总结，使后续正式改稿与制图不再依赖任何未决的结构或图文边界选择。
+
+## Notes
+
+- **目标刊物与视觉预算**：锁定 IEEE Communications Magazine 常规稿（全文最多 6 个图表视觉单元，保持 `1 表 + 5 图 = 6`：合并后的引言保留 `Table 1`；架构节重构 `Figure 1` 并保留 `Figure 2`、`Figure 3`；实验节保留 `Figure 4`、`Figure 5`）。
+- **平台命名与领域词表对齐**：全篇平台名称由旧稿 `WFB-FL` 统一更新为 **WEFT**（Wireless Environment for Federated Training），统一定性为**面向无线网络环境的联邦学习平台**（避免混用旧稿“联邦学习实验平台 / 无线实验平台”等窄化标签），严格遵循根目录 [GLOSSARY.md](../../GLOSSARY.md) 的术语定义（包括“更新验收”“全员收齐”）。
+- **隐私保护暂缓入稿原则**：本地训练数据的隐私保护（运行层上传前整份更新 L2 裁剪与高斯加噪口径）因尚未实现且后续落位与具体写法待定，本轮正文暂不写入（合并版引言亦不预锁固定补入位置与句式）；同时**严禁放入末节“讨论与展望”充当未来研究方向**。
+- **硬件实体事实基线**：服务端与边缘客户端板卡均为 NVIDIA Jetson Orin Nano（15 W 模式）；无线收发采用基于 Realtek RTL8812AU 芯片的 AC1200 双频 USB 无线网卡，配备 2.4/5 GHz 双外置全向偶极子天线（无额外商用品牌型号或精确 dBi 数值）。图内文字密度须符合 IEEE Magazine 规范，详细硬件参数与流程在配图正文中展开。
+- **语言与工作载体约定**：中文底稿的节标题与小标题统一使用中文，同时在改稿规范中附英文对照标题备后续英文稿使用；本路线只锚定中文初稿 Markdown，不读取本项目任何编译 PDF。
+- **权威参考范本与省 token 原则**：对齐三篇指定 IEEE Communications Magazine 范本——（1）Xu et al., *Towards Critical Industrial Wireless Control: Prototype Implementation and Experimental Evaluation on URLLC*（2023.09）；（2）Deng et al., *Distributed Coordination for Heterogeneous Non-Terrestrial Networks*（2026.06，优先使用公开 `arXiv:2502.17366` HTML 文本）；（3）Zhu et al., *Design and Implementation of Visible Light Positioning Systems Based on Photodiode Arrays*（2023.11）。无公开 HTML 的参考文章由独立上下文子代理以轻量 Python 纯文本抽取方式读取，不使用视觉解析 PDF，也不将原文载入主会话。
+- **工单执行技能约定**：`research` 工单调用 `research` 技能；`grilling` 工单同时调用 `grilling` 与 `domain-modeling` 技能；`prototype` 工单调用 `prototype` 技能产出可审阅的章节结构/段落/配图规格原型并链接回工单。
+
+## Decisions so far
+
+<!-- 已解决工单的结论索引：每条一行，详细决定只保存在对应工单及链接资产中。 -->
+
+- [剖析三篇参考 IEEE Magazine 的章节叙事、系统图信息密度与末节展望范式](issues/01-剖析三篇参考Magazine体裁与配图密度.md)：确立 ComMag 无编号小标题与“首段引出对比表 + 3–4 条贡献收束”引言范式，明确架构图仅标 1–4 词实体/模块名（芯片参数与流程入正文）及末节 1.2–1.6 栏“边界 + 4–5 条三段式展望 + 总结”结构，详见 [调研报告](research/01-三篇参考Magazine体裁与配图密度.md)。
+- [确定 WEFT 隐私保护机制在正文中的技术口径、所属层级与创新点比重](issues/02-确定WEFT隐私保护在正文中的口径与落位.md)：锁定运行层上传前整份模型更新 L2 裁剪与高斯加噪口径并同步词表；因尚未实现，本轮正文暂不写入、亦禁入末节未来工作，仅在规范中预留引言与架构运行层接入槽位待实现后无损补入。
+- [设计合并后的“引言”逻辑衔接、Table 1 嵌入位置与 WEFT 创新点总结方案](issues/03-设计合并版引言与创新点总结原型.md)：统一按词表将 WEFT 定性为“面向无线网络环境的联邦学习平台”（登记 `_Avoid_` 去除“实验平台”窄化标签），采用约 960 字四段式推进链于第 3 段首句引出更新后的 `Table 1`，并以表后第 4 段集中亮出消费级 802.11 网卡破局巧思、五层跨层闭环与 11 节点实机落地（不单列机制堆砌清单，暂不预设引言隐私补入句式，室内干扰与射频仪表边界移交末节），详见 [合并版引言原型](prototypes/03-合并版引言原型.md)。
+
+## Not yet specified
+
+- 全稿在合并引言（已收敛至约 960 字 + `Table 1`，较原第 1、2 节释放约 600 字预算）、扩写架构节（新增网络实体与工作流程描述）、将末节扩充至至少一栏（含承接自引言的室内干扰与射频仪表测量边界）及同步更新总标题/保留章节平台定性后的总字数配平，以及如何整体替换旧版 [spec.md](../fl-testbed-magazine-draft/spec.md) 中的冲突冻结条款。
+- 重构后的 `Figure 1` 与架构节保留的 `Figure 2`、`Figure 3` 之间，以及架构节硬件实体介绍与第 3 节“真实硬件实验”开篇实验设置之间的衔接与去重边界（待架构节小标题与 `Figure 1` 规格敲定后细化）。
+
+## Out of scope
+
+- 第 3 节（原第 4 节）“真实硬件实验”的正文论述、实验设计与两张实验结果图（原 `Figure 4`、`Figure 5`）的实质内容修改（正式改稿阶段仅做图号确认与平台名 `WEFT` 统一）。
+- 同步修改 `.scratch/fl-testbed-magazine-draft/prototypes/latex/` 下的 LaTeX 源码或重新生成 Overleaf 压缩包。
+- 在本规划路线内执行真实硬件训练实验、编写平台差分隐私代码，或直接撰写英文投稿全文。
