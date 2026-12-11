@@ -1,0 +1,6 @@
+Processing /var/tmp/weft-cifar.SpU1rdvF/torchvision-0.20.0a0+afc54f7-cp310-cp310-linux_aarch64.whl
+Installing collected packages: torchvision
+Successfully installed torchvision-0.20.0a0+afc54f7
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+{"torch": "2.5.0a0+872d972e41.nv24.08", "torchvision": "0.20.0a0+afc54f7", "cuda": "12.6", "cudnn": 90300, "gpu": "Orin"}
+{"host": "fl02", "data": "/srv/wfb-ng-fl/cifar-10-batches-py", "available_before_stage_removal": 1229533184}

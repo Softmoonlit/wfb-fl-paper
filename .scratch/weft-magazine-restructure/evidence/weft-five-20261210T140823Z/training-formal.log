@@ -1,0 +1,49 @@
+{"job_id": "weft-five-formal-b1-high", "profile": "high", "block": 1, "execution": "succeeded", "recovered": "ready", "rounds": 8, "planned_rounds": 8, "reason": "completed"}
+{"job_id": "weft-five-formal-b1-low-mcs", "profile": "low-mcs", "block": 1, "execution": "succeeded", "recovered": "ready", "rounds": 8, "planned_rounds": 8, "reason": "completed"}
+Traceback (most recent call last):
+  File "<string>", line 14, in <module>
+  File "/usr/lib/python3.10/pathlib.py", line 1134, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/usr/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '/var/lib/wfb-ng-fl/evidence/weft-five-formal-b1-third/evidence_manifest.json'
+Traceback (most recent call last):
+  File "<string>", line 14, in <module>
+  File "/usr/lib/python3.10/pathlib.py", line 1134, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/usr/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '/var/lib/wfb-ng-fl/evidence/weft-five-formal-b1-third/evidence_manifest.json'
+Traceback (most recent call last):
+  File "<string>", line 14, in <module>
+  File "/usr/lib/python3.10/pathlib.py", line 1134, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/usr/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '/var/lib/wfb-ng-fl/evidence/weft-five-formal-b1-third/evidence_manifest.json'
+Traceback (most recent call last):
+  File "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/run-training.py", line 275, in <module>
+    while time.monotonic()<deadline:
+  File "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/run-training.py", line 271, in main
+    assert accepted['status']=='accepted' and accepted['job_id']==job_id, accepted
+  File "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/run-training.py", line 247, in run_one
+    model_downlink_seconds=down-pub, local_training_seconds=train,
+  File "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/run-training.py", line 178, in collect_client_evidence
+    return status
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 621, in result_iterator
+    yield _result_or_cancel(fs.pop())
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 319, in _result_or_cancel
+    return fut.result(timeout)
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 451, in result
+    return self.__get_result()
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/run-training.py", line 176, in export
+    node=status['nodes'][str(i)]
+  File "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/run-training.py", line 143, in board
+    assert readback == {name: str(value) for name,value in limits.items()},readback
+  File "/usr/lib/python3.10/subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['ssh', '-T', '-oBatchMode=yes', '-oConnectTimeout=5', '-oStrictHostKeyChecking=yes', 'fl02', 'sudo -n /usr/bin/python3 -I -B -c \'\nimport hashlib,json,os,socket,struct,subprocess,sys\nfrom pathlib import Path\nhost,mode=sys.argv[1:3]\nassert socket.gethostname()==host\nrole=\'"\'"\'server\'"\'"\' if host==\'"\'"\'fl00\'"\'"\' else \'"\'"\'client\'"\'"\'\nunit=f\'"\'"\'wfb-fl-{role}-daemon.service\'"\'"\'\nparent=Path(\'"\'"\'/srv/wfb-ng-fl\'"\'"\')/role\nlog=parent/\'"\'"\'wfb_uplink.log\'"\'"\'\nif mode==\'"\'"\'client-evidence\'"\'"\':\n    assert host!=\'"\'"\'fl00\'"\'"\'\n    job_id=sys.argv[3]\n    archive=Path(\'"\'"\'/var/lib/wfb-ng-fl/evidence\'"\'"\')/job_id\n    receipt=json.loads((archive/\'"\'"\'evidence_manifest.json\'"\'"\').read_text())\n    assert receipt[\'"\'"\'job_id\'"\'"\']==job_id and receipt[\'"\'"\'node_id\'"\'"\']==int(host[2:]),receipt\n    for filename, fact in receipt[\'"\'"\'files\'"\'"\'].items():\n        path=archive/filename\n        assert path.resolve().is_relative_to(archive)\n        assert hashlib.sha256(path.read_bytes()).hexdigest()==fact[\'"\'"\'sha256\'"\'"\'],filename\n    subprocess.run([\'"\'"\'tar\'"\'"\',\'"\'"\'-C\'"\'"\',str(archive),\'"\'"\'-cf\'"\'"\',\'"\'"\'-\'"\'"\',\'"\'"\'.\'"\'"\'],check=True)\n    raise SystemExit\nif mode==\'"\'"\'export\'"\'"\':\n    dev,ino,offset=map(int,sys.argv[3:6]); st=log.stat()\n    assert (st.st_dev,st.st_ino)==(dev,ino) and st.st_size>=offset\n    with log.open(\'"\'"\'rb\'"\'"\') as stream:\n        stream.seek(offset)\n        remaining=st.st_size-offset\n        while remaining:\n            block=stream.read(min(remaining,1048576))\n            assert block\n            sys.stdout.buffer.write(block)\n            remaining-=len(block)\n    raise SystemExit\nmanifest=Path(\'"\'"\'/srv/wfb-ng-fl/releases/weft-five-20261210T140823Z/manifest.json\'"\'"\')\nassert hashlib.sha256(manifest.read_bytes()).hexdigest()==sys.argv[3]\nmodules=json.loads(manifest.read_text())[\'"\'"\'modules\'"\'"\']\ninstall=Path(\'"\'"\'/usr/local/lib/python3.10/dist-packages/wfb_ng/fl\'"\'"\')\nfor name,digest in modules.items():\n    assert hashlib.sha256((install/name).read_bytes()).hexdigest()==digest,name\nrun=lambda *argv: subprocess.check_output(argv,text=True).strip()\npid=run(\'"\'"\'systemctl\'"\'"\',\'"\'"\'show\'"\'"\',unit,\'"\'"\'--value\'"\'"\',\'"\'"\'-p\'"\'"\',\'"\'"\'MainPID\'"\'"\')\nassert int(pid)>0\nnative,=run(\'"\'"\'pgrep\'"\'"\',\'"\'"\'-P\'"\'"\',pid,\'"\'"\'-x\'"\'"\',\'"\'"\'wfb_v6_uplink\'"\'"\').splitlines()\ncmdline=Path(\'"\'"\'/proc\'"\'"\',native,\'"\'"\'cmdline\'"\'"\').read_text().split(\'"\'"\'\\0\'"\'"\')[:-1]\nexpected_native=json.loads(manifest.read_text())[\'"\'"\'native_sha256\'"\'"\']\nassert hashlib.sha256(Path(\'"\'"\'/proc\'"\'"\',native,\'"\'"\'exe\'"\'"\').read_bytes()).hexdigest()==expected_native\nassert cmdline[cmdline.index(\'"\'"\'--fec-k\'"\'"\')+1]==\'"\'"\'8\'"\'"\' and cmdline[cmdline.index(\'"\'"\'--fec-n\'"\'"\')+1]==\'"\'"\'12\'"\'"\'\nif host==\'"\'"\'fl00\'"\'"\':\n    assert cmdline[cmdline.index(\'"\'"\'--grant-duration-ms\'"\'"\')+1]==\'"\'"\'30\'"\'"\'\n    assert cmdline[cmdline.index(\'"\'"\'--guard-interval-ms\'"\'"\')+1]==\'"\'"\'5\'"\'"\'\niface,=[p.name for p in Path(\'"\'"\'/sys/class/net\'"\'"\').iterdir()\n        if (p/\'"\'"\'device/driver\'"\'"\').exists() and (p/\'"\'"\'device/driver\'"\'"\').resolve().name==\'"\'"\'rtl88xxau_wfb\'"\'"\']\niw=run(\'"\'"\'iw\'"\'"\',\'"\'"\'dev\'"\'"\',iface,\'"\'"\'info\'"\'"\')\nbw,power,mcs=map(int,sys.argv[4:7])\nassert \'"\'"\'type monitor\'"\'"\' in iw and \'"\'"\'channel 149 (5745 MHz)\'"\'"\' in iw and f\'"\'"\'width: {bw} MHz\'"\'"\' in iw,iw\nassert f\'"\'"\'txpower {-power}.00 dBm\'"\'"\' in iw,iw\nport=int(cmdline[cmdline.index(\'"\'"\'--radio-control-port\'"\'"\')+1])\nwith socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as control:\n    control.settimeout(3)\n    control.connect((\'"\'"\'127.0.0.1\'"\'"\',port))\n    control.send(struct.pack(\'"\'"\'!IB\'"\'"\',0x57454654,3))\n    fec=struct.unpack(\'"\'"\'!II2B\'"\'"\',control.recv(32))\n    assert fec==(0x57454654,0,8,12),fec\n    control.send(struct.pack(\'"\'"\'!IB\'"\'"\',0x57454654,4))\n    radio=struct.unpack(\'"\'"\'!II7B\'"\'"\',control.recv(32))\n    assert radio[:2]==(0x57454654,0) and radio[4:7]==(0,bw,mcs),radio\npower=run(\'"\'"\'nvpmodel\'"\'"\',\'"\'"\'-q\'"\'"\')\nassert power==\'"\'"\'NV Power Mode: 15W\\n0\'"\'"\',power\nlimits = {\n    \'"\'"\'/sys/devices/platform/17000000.gpu/devfreq_dev/max_freq\'"\'"\': 612000000,\n    \'"\'"\'/sys/kernel/nvpmodel_clk_cap/emc\'"\'"\': 2133000000,\n    \'"\'"\'/sys/devices/system/cpu/online\'"\'"\': \'"\'"\'0-5\'"\'"\',\n    \'"\'"\'/sys/kernel/debug/bpmp/debug/clk/emc/mrq_rate_locked\'"\'"\': 0,\n}\nlimits.update({f\'"\'"\'/sys/devices/system/cpu/cpu{i}/cpufreq/scaling_max_freq\'"\'"\': 1497600\n               for i in range(6)})\nreadback = {name: Path(name).read_text().strip() for name in limits}\nassert readback == {name: str(value) for name,value in limits.items()},readback\nspace=os.statvfs(parent); avail=space.f_bavail*space.f_frsize\nassert avail>=1536*1024**2, avail\nst=log.stat()\nprint(json.dumps(dict(host=host,radio=iw,radio_readback=radio,fec_readback=fec,\n                     nvpmodel=power,power_readback=readback,native_cmdline=cmdline,native_pid=native,\n                     native_sha256=expected_native,available=avail,log_cursor=[st.st_dev,st.st_ino,st.st_size])))\n\' fl02 client-evidence weft-five-formal-b1-third']' returned non-zero exit status 1.

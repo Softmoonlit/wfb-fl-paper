@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/publish-delivery.py", line 82, in <module>
+    wait_for_verification(batch)
+  File "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/publish-delivery.py", line 77, in wait_for_verification
+    raise RuntimeError(f'正式交付未通过复核，请查阅 {batch / "delivery-verification.log"}')
+RuntimeError: 正式交付未通过复核，请查阅 /home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/delivery-verification.log

@@ -1,0 +1,2 @@
+{"torch": "2.5.0a0+872d972e41.nv24.08", "torchvision": "0.20.0a0+afc54f7", "cuda": "12.6", "cudnn": 90300, "gpu": "Orin"}
+{"host": "fl00", "data": "/srv/wfb-ng-fl/cifar-10-batches-py", "available_before_stage_removal": 62382665728}

@@ -1,0 +1,32 @@
+Selecting previously unselected package libcusparselt0.
+(Reading database ... 233712 files and directories currently installed.)
+Preparing to unpack .../libcusparselt0-direct_0.7.1.0-1_arm64.deb ...
+Unpacking libcusparselt0 (0.7.1.0-1) ...
+Setting up libcusparselt0 (0.7.1.0-1) ...
+Processing triggers for libc-bin (2.35-0ubuntu3.8) ...
+Processing /var/tmp/weft-cifar.pdrtz6iA/filelock-3.20.0-py3-none-any.whl
+Processing /var/tmp/weft-cifar.pdrtz6iA/fsspec-2025.12.0-py3-none-any.whl
+Processing /var/tmp/weft-cifar.pdrtz6iA/mpmath-1.3.0-py3-none-any.whl
+Processing /var/tmp/weft-cifar.pdrtz6iA/networkx-3.4.2-py3-none-any.whl
+Processing /var/tmp/weft-cifar.pdrtz6iA/numpy-1.23.5-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl
+Processing /var/tmp/weft-cifar.pdrtz6iA/sympy-1.13.1-py3-none-any.whl
+Processing /var/tmp/weft-cifar.pdrtz6iA/torch-2.5.0a0+872d972e41.nv24.08-cp310-cp310-linux_aarch64.whl
+Processing /var/tmp/weft-cifar.pdrtz6iA/torchvision-0.20.0a0+afc54f7-cp310-cp310-linux_aarch64.whl
+Processing /var/tmp/weft-cifar.pdrtz6iA/typing_extensions-4.15.0-py3-none-any.whl
+Installing collected packages: mpmath, typing-extensions, torchvision, torch, sympy, numpy, networkx, fsspec, filelock
+  Attempting uninstall: mpmath
+    Found existing installation: mpmath 0.0.0
+    Not uninstalling mpmath at /usr/lib/python3/dist-packages, outside environment /usr
+    Can't uninstall 'mpmath'. No files were found to uninstall.
+  Attempting uninstall: sympy
+    Found existing installation: sympy 1.9
+    Not uninstalling sympy at /usr/lib/python3/dist-packages, outside environment /usr
+    Can't uninstall 'sympy'. No files were found to uninstall.
+  Attempting uninstall: numpy
+    Found existing installation: numpy 1.21.5
+    Not uninstalling numpy at /usr/lib/python3/dist-packages, outside environment /usr
+    Can't uninstall 'numpy'. No files were found to uninstall.
+Successfully installed filelock-3.20.0 fsspec-2025.12.0 mpmath-1.3.0 networkx-3.4.2 numpy-1.23.5 sympy-1.13.1 torch-2.5.0a0+872d972e41.nv24.8 torchvision-0.20.0a0+afc54f7 typing-extensions-4.15.0
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+{"torch": "2.5.0a0+872d972e41.nv24.08", "torchvision": "0.20.0a0+afc54f7", "cuda": "12.6", "cudnn": 90300, "gpu": "Orin"}
+{"host": "fl03", "data": "/srv/wfb-ng-fl/cifar-10-batches-py", "available_before_stage_removal": 3040661504}

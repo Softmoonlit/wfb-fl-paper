@@ -1,0 +1,35 @@
+fl00 CIFAR-10 与 CUDA 已验证
+fl01 CIFAR-10 与 CUDA 已验证
+fl04 CIFAR-10 与 CUDA 已验证
+fl05 CIFAR-10 与 CUDA 已验证
+fl03 CIFAR-10 与 CUDA 已验证
+Traceback (most recent call last):
+  File "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/prepare-training-env.py", line 121, in <module>
+    main()
+  File "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/prepare-training-env.py", line 117, in main
+    list(pool.map(lambda i: deploy(f'fl{i:02d}', data_path, data_digests), range(6)))
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 621, in result_iterator
+    yield _result_or_cancel(fs.pop())
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 319, in _result_or_cancel
+    return fut.result(timeout)
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/prepare-training-env.py", line 117, in <lambda>
+    list(pool.map(lambda i: deploy(f'fl{i:02d}', data_path, data_digests), range(6)))
+  File "/home/fl/projects/wfb-ng-fl/.scratch/fl-testbed-magazine-draft/evidence/weft-five-20261210T140823Z/prepare-training-env.py", line 98, in deploy
+    subprocess.run([*base, 'rm', '-rf', '--', stage], check=True, timeout=12)
+  File "/usr/lib/python3.10/subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1154, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 2047, in _communicate
+    self.wait(timeout=self._remaining_time(endtime))
+  File "/usr/lib/python3.10/subprocess.py", line 1209, in wait
+    return self._wait(timeout=timeout)
+  File "/usr/lib/python3.10/subprocess.py", line 1951, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['ssh', '-oBatchMode=yes', '-oConnectTimeout=5', '-oStrictHostKeyChecking=yes', '-oControlMaster=no', '-oControlPath=none', 'fl02', 'rm', '-rf', '--', '/var/tmp/weft-cifar.SpU1rdvF']' timed out after 11.999960191002174 seconds

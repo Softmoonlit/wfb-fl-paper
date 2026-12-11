@@ -1,0 +1,14 @@
+{
+  "move": [
+    "comm-weft05-20261210T140823Z-p1-r1/role/rounds/30aae585-41d8-4360-9511-2c75aff78b8b/model.bin",
+    "comm-weft05-20261210T140823Z-p1-r1/role/rounds/30aae585-41d8-4360-9511-2c75aff78b8b/update.bin",
+    "comm-rsmc20261109T060537Z-g30-d5-model/role/rounds/81f1fdf3-d962-48d1-890e-c4ffb6583d86/model.bin",
+    "comm-rsmc20261109T060537Z-g30-d5-model/role/rounds/81f1fdf3-d962-48d1-890e-c4ffb6583d86/update.bin"
+  ],
+  "retained": [
+    "comm-weft05-20261210T140823Z-p1-r1/role/inbox/30aae585-41d8-4360-9511-2c75aff78b8b/model.bin",
+    "comm-rsmc20261109T060537Z-g30-d5-model/role/inbox/81f1fdf3-d962-48d1-890e-c4ffb6583d86/model.bin"
+  ],
+  "sha256": "4b55cee2f0bdcfbbf610167a505efee0e2c50e3306fed02bda3613807c234e96",
+  "size_bytes": 44770302
+}
